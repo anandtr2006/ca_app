@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B2545">
+<title>CA Inter Prep</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header id="top"><div id="title">CA Inter Prep</div><div id="sub"></div></header>
+<main id="view"></main>
+<nav id="nav">
+  <button data-tab="today" class="on"><span class="ic">&#9673;</span>Today</button>
+  <button data-tab="papers"><span class="ic">&#9776;</span>Papers</button>
+  <button data-tab="mock"><span class="ic">&#9201;</span>Mock</button>
+  <button data-tab="plan"><span class="ic">&#9998;</span>Roadmap</button>
+  <button data-tab="more"><span class="ic">&#8943;</span>More</button>
+</nav>
+<script src="syllabus.js"></script>
+<script src="roadmap.js"></script>
+<script>
+window.QB=[];window.FC=[];
+function hid(s){var h=5381;for(var i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))|0;return (h>>>0).toString(36);}
+// Q(paper, chapter, question, [options], index of answer, explanation)
+function Q(p,c,q,o,a,e){
+  // shuffle options in a stable order per question so answers are spread across A-D
+  var id=p+c+hid(q), seed=parseInt(hid(q+"x"),36), idx=[0,1,2,3];
+  var fixed=o.some(function(x){return /all of the above|none of the above/i.test(x);});
+  if(!fixed){for(var i=3;i>0;i--){seed=(seed*1103515245+12345)>>>0;var j=(seed>>>16)%(i+1);var t=idx[i];idx[i]=idx[j];idx[j]=t;}}
+  QB.push({id:id,p:p,c:c,q:q,o:idx.map(function(k){return o[k];}),a:idx.indexOf(a),e:e});}
+// F(paper, chapter, front, back)
+function F(p,c,f,b){FC.push({id:"f"+p+c+hid(f),p:p,c:c,f:f,b:b});}
+</script>
+<script src="data/p1.js"></script>
+<script src="data/p2.js"></script>
+<script src="data/p3.js"></script>
+<script src="data/p4.js"></script>
+<script src="data/p5.js"></script>
+<script src="data/p6.js"></script>
+<script src="data/flash.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
