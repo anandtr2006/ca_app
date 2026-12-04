@@ -111,7 +111,25 @@ for k, (lo, hi) in want.items():
     elif not lo <= n <= hi: err.append(f"set '{k}' has {n} questions; expected {lo}" + (f" to {hi}" if hi != lo else ""))
 import re as _re0
 _MATCH = _re0.compile(r"\bMatch\b.*\bList\b|\bList[- ]I\b.*\bList[- ]II\b", _re0.I)
+# APPLY SET RULE (3.0, 04-12-2026): exercises beyond MCQs (FORMAT.md 3B). Each item has a type and the fields that type needs.
+_AP = {"num": ("ans",), "je": ("accts", "lines"), "desc": ("model", "pts"), "recall": ("a",)}
+for i_, q in enumerate(sets.get("apply", {}).get("q", []), 1):
+    w = f"apply {i_}"; t_ = q.get("type")
+    if t_ not in _AP: err.append(f"{w}: type must be one of {list(_AP)}"); continue
+    if not q.get("q"): err.append(f"{w}: empty question")
+    for f_ in _AP[t_]:
+        if not q.get(f_) and q.get(f_) != 0: err.append(f"{w}: a '{t_}' item needs '{f_}'")
+    if q.get("r") not in ids: err.append(f"{w}: 'r' = {q.get('r')!r} is not a card id in the notes")
+    if t_ == "num" and not isinstance(q.get("ans"), (int, float)): err.append(f"{w}: 'ans' must be a number")
+    if t_ in ("num", "je") and not q.get("x"): err.append(f"{w}: give the working in 'x'")
+    if t_ == "je":
+        for L in q.get("lines", []):
+            if L.get("dr") not in q.get("accts", []) or L.get("cr") not in q.get("accts", []): err.append(f"{w}: every debit and credit account must be in 'accts'")
+            if not isinstance(L.get("amt"), (int, float)): err.append(f"{w}: line amount must be a number")
+    if t_ == "desc" and not 3 <= len(q.get("pts", [])) <= 8: warn.append(f"{w}: give 3 to 8 points to tick")
+if "apply" not in sets: warn.append("no 'apply' set: add 5 to 8 exercises (numericals, journal entries, descriptive, recall)")
 for k, s in sets.items():
+    if k == "apply": continue
     seen = collections.Counter()
     for q in s.get("q", []) + s.get("nokey", []):
         w = f"{k} {q.get('s', '?')}"

@@ -905,81 +905,12 @@ def questions_json(path):
                 if q.get(k): q[k] = [frac_only(v) for v in q[k]]
     return d
 
-# 1.15.15 (Anand, 15-11-2026): CHAPTER CHIPS. The first concept card of each Chapter of a Labour Code carries a chip
-# "Chapter III · Payment of Wages (Secs. 15–25)". Chapter tables are from the India Code arrangement of sections.
-CODE_CHAPTERS = {
- "SS": [("I","Preliminary",1,3),("II","Social Security Organisations",4,13),("III","Employees' Provident Fund",14,23),
-        ("IV","Employees' State Insurance Corporation",24,52),("V","Gratuity",53,58),("VI","Maternity Benefit",59,72),
-        ("VII","Employees' Compensation",73,99),("VIII","Social Security and Cess for Building and Other Construction Workers",100,108),
-        ("IX","Social Security for Unorganised, Gig and Platform Workers",109,114),("X","Finance and Accounts",115,121),
-        ("XI","Authorities, Assessment, Compliance and Recovery",122,132),("XII","Offences and Penalties",133,138),
-        ("XIII","Employment Information and Monitoring",139,140),("XIV","Miscellaneous",141,164)],
- "IR": [("I","Preliminary",1,2),("II","Bi-partite Forums",3,4),("III","Trade Unions",5,27),("IV","Standing Orders",28,39),
-        ("V","Notice of Change",40,41),("VI","Voluntary Reference of Disputes to Arbitration",42,42),
-        ("VII","Mechanism for Resolution of Industrial Disputes",43,61),("VIII","Strikes and Lock-outs",62,64),
-        ("IX","Lay-off, Retrenchment and Closure",65,76),("X","Special Provisions on Lay-off, Retrenchment and Closure in Certain Establishments",77,82),
-        ("XI","Worker Re-skilling Fund",83,83),("XII","Unfair Labour Practices",84,84),("XIII","Offences and Penalties",85,89),("XIV","Miscellaneous",90,104)],
- "W":  [("I","Preliminary",1,4),("II","Minimum Wages",5,14),("III","Payment of Wages",15,25),("IV","Payment of Bonus",26,41),
-        ("V","Advisory Board",42,42),("VI","Payment of Dues, Claims and Audit",43,50),("VII","Inspector-cum-Facilitator",51,51),
-        ("VIII","Offences and Penalties",52,56),("IX","Miscellaneous",57,69)],
- "OSH":[("I","Preliminary",1,2),("II","Registration",3,5),("III","Duties of Employer and Employees",6,15),("IV","Occupational Safety and Health",16,22),
-        ("V","Health, Safety and Working Conditions",23,23),("VI","Welfare Provisions",24,24),("VII","Hours of Work and Annual Leave with Wages",25,32),
-        ("VIII","Maintenance of Registers, Records and Returns",33,33),("IX","Inspector-cum-Facilitators and Other Authority",34,42),
-        ("X","Employment of Women",43,44),("XI","Contract Labour, Inter-State Migrant Workers, etc.",45,93),("XII","Offences and Penalties",94,114),
-        ("XIII","Social Security Fund",115,115),("XIV","Miscellaneous",116,143)],
-}
-CODE_NAME = {"SS":"Code on Social Security, 2020","IR":"Industrial Relations Code, 2020","W":"Code on Wages, 2019","OSH":"OSH Code, 2020"}
-CHAP_PAL = ["blue", "orange", "green", "violet", "red", "teal", "pink", "amber", "indigo"]
-DAY_CODE = {}   # CA app: no Labour Code days (chapter chips off)
-def chapter_chips(day, notes):
-    code = DAY_CODE.get(int(day))
-    if not code: return
-    chap_of = lambda x: next((c for c in CODE_CHAPTERS[code] if c[2] <= x <= c[3]), None)
-    cards = []
-    for n in notes:
-        if n.get("div") or not n.get("id"): continue
-        badge = re.sub(r"<[^>]+>", "", n.get("badge", ""))
-        m = re.match(r"Secs?\.\s*([^;·]*)", badge)
-        if not m: continue
-        toks = re.findall(r"(?<![\d(])(\d+)(?:\([^)]*\))*(?:\s*[–-]\s*(\d+))?", m.group(1))
-        if not toks: continue
-        if len(toks) == 1 and toks[0][1]:            # one range, e.g. "Secs. 115–164": every chapter it spans
-            lo, hi = int(toks[0][0]), int(toks[0][1])
-            own = [c for c in CODE_CHAPTERS[code] if c[3] >= lo and c[2] <= hi]
-            rest = []
-        else:                                         # a list: the chapter of the first section starts here
-            own = [chap_of(int(toks[0][0]))]
-            rest = [chap_of(int(t[0])) for t in toks[1:]] + [chap_of(int(t[1])) for t in toks if t[1]]
-        cards.append((n, [c for c in own if c], [c for c in rest if c]))
-    starts = {c[0] for _, own, _ in cards for c in own}
-    seen = set()
-    for n, own, rest in cards:
-        chs = []
-        for c in own + [c for c in rest if c[0] not in starts]:
-            if c[0] not in seen and c not in chs: chs.append(c)
-        chs.sort(key=lambda c: c[2])
-        if not chs: continue
-        for c in chs: seen.add(c[0])
-        a0, a1 = chs[0][2], chs[-1][3]
-        rng = f"Sec. {a0}" if a0 == a1 else f"Secs. {a0}–{a1}"
-        if len(chs) == 1: n["chap"] = f"Chapter {chs[0][0]} · {chs[0][1]} ({rng})"
-        else:
-            nm = (" and " if len(chs) == 2 else " to ").join([chs[0][0], chs[-1][0]])
-            n["chap"] = f"Chapters {nm} · " + "; ".join(c[1] for c in chs) + f" ({rng})"
-    # CHAPTER COLOUR RULE (Anand, 17-11-2026: "all the chapter heading having same colour is making it difficult to
-    # differentiate"): each chapter gets its own colour, in turn from CHAP_PAL, so the eye sees where a chapter ends.
-    # Every section card from a chapter chip up to the next chip takes that colour (chip, badge and card together);
-    # cards without a section badge (overview, maps, time limits, traps) keep their own colour.
-    secids = {id(n) for n, _, _ in cards}; k = -1
-    for n in notes:
-        if n.get("chap"): k += 1
-        if k >= 0 and id(n) in secids: n["c"] = CHAP_PAL[k % len(CHAP_PAL)]
+# CA app: the APFC chapter chips for Labour Code days (CODE_CHAPTERS, chapter_chips) were removed in v3.0.
 
 if __name__ == "__main__":
     day, npath, qpath, title, meta = sys.argv[1:6]
     TIME_ON = int(day) not in TIME_OFF_DAYS and bool(re.search(r"\bP[235]\b", title))
     data = questions_json(qpath) if qpath.endswith(".json") else questions_md(qpath)
     data.update(day=int(day), title=title, meta=meta, notes=notes(npath))
-    chapter_chips(day, data["notes"])
     if any(n.get("orig") for n in data["notes"]): data["origdir"] = "img/d%02d/" % int(day)
     print(json.dumps(data, ensure_ascii=False))

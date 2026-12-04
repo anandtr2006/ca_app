@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>/* 1.17.13 PAGE SWAP RULE: if the app holds a downloaded page newer than this one (menu > Check for updates),
+   this page's own script exits at once and, when this page has finished loading, the downloaded page is written into the
+   same document - same address, so the progress (localStorage) is the same. The written page carries its own version,
+   so it never swaps again. */
+(function(){try{var A=window.Android;if(!A||!A.webVc||window.__swap)return;if(!(A.webVc()>/*VC*/0))return;
+var h=A.webPage();if(!h||h.length<100000)return;window.__swap=1;document.documentElement.style.visibility="hidden";
+addEventListener("DOMContentLoaded",function(){setTimeout(function(){window.__swap=2;document.open();document.write(h);document.close()},0)})}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>CA Inter Daily</title>
+<style>
+@@include css/fonts.css@@
+@@include css/app.css@@
+@@include css/v3.css@@
+</style>
+<script>/* 1.31.1: the website (no Android shell) gets html.web */if(!window.Android)document.documentElement.classList.add("web")</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <button id="menuB" type="button" aria-label="Open menu"><i></i><i></i><i></i></button><div class="ttlw"><h1 id="dayTitle">CA Inter Daily</h1><p id="dayMeta"></p></div><button id="searchB" type="button" aria-label="Search the app" title="Search"></button>
+  <div class="ctl"><select id="daySel" aria-label="Choose day"></select></div>
+</div></header>
+<div id="drw" hidden><div class="drw-bg" id="drwBg"></div><aside class="drw-p" aria-label="Menu"><div class="drw-h"><b>Menu</b><button id="drwX" type="button">Close</button></div><h4>Display</h4><div class="drw-disp"><button id="fsDown" type="button" aria-label="Smaller text"><b>A−</b>Smaller text</button><button id="fsUp" type="button" aria-label="Larger text"><b>A+</b>Larger text</button><button id="nightB" type="button" aria-label="Night mode"></button><button id="thm" type="button" aria-label="Switch look">Paper</button></div><h4>Time on the app</h4><button class="tile" id="useT" type="button" style="--c:var(--teal);--cb:var(--teal-bg)"><b>Today · <span data-u="day">0 min</span></b><span>This sitting <span data-u="ses">0 min</span> · daily record ›</span></button><h4>Settings</h4><button class="tile" id="setT" type="button" style="--c:var(--blue);--cb:var(--blue-bg)"><b>Exam dates, marking, backup</b><span>Settings and backup ›</span></button><button class="tile" id="tgtT" type="button" style="--c:var(--amber);--cb:var(--amber-bg)"><b>Target plan and reminders</b><span>Plan against progress ›</span></button><div id="updBox" hidden><h4>App update</h4><button class="tile" id="updT" type="button" style="--c:var(--teal);--cb:var(--teal-bg)"><b>Check for updates</b><span id="updS">Running /*VERSION*/ · tap to check</span></button></div><h4>Extras</h4><div id="drwList"></div><p class="sub" style="margin-top:14px">Extras sit outside the day-by-day plan. Read a daily dossier once a day and tap "Done for today" at the end; a ready reckoner is for look-up.</p></aside></div>
+<div id="zoom"><img alt=""></div><div id="zbar"><button id="zout">−</button><button id="zin">+</button><button class="x" id="zx">Close</button></div>
+<button id="wsearch" type="button">Search web<span></span></button>
+<div id="srch" hidden role="dialog" aria-label="Search the app"><div class="sr-h"><div class="sr-in"><input id="srQ" type="search" placeholder="Search notes, tests, flashcards…" autocomplete="off" enterkeyhint="search"><button id="srX" type="button" aria-label="Close search">Close</button></div><label class="sr-o"><input type="checkbox" id="srDay"> Only the day I am on</label><p class="sr-n" id="srN"></p></div><div class="sr-b" id="srR"></div></div>
+<nav class="tabs" aria-label="Sections">
+  <a href="#today" data-v="today" data-alt="target settings"><i>★</i>Today<span class="pill" id="tgPill" hidden></span></a>
+  <a href="#notes" data-v="notes"><i>L</i>Learn</a>
+  <a href="#review" data-v="review"><i>R</i>Review<span class="pill" id="duePill" hidden></span></a>
+  <a href="#test" data-v="test" data-alt="apply"><i>T</i>Tests</a>
+  <a href="#progress" data-v="progress" data-alt="map"><i>P</i>Progress</a>
+</nav>
+<button id="navFab" type="button" aria-label="Open the menu" aria-expanded="false"><i>★</i><span class="pill" id="fabPill" hidden></span></button>
+<div id="useOv" hidden role="alertdialog" aria-live="assertive"><div class="uo-c"><div class="uo-i">⏱</div><b class="uo-b"></b><p class="uo-t"></p><p class="uo-s"></p><div class="uo-x">Tap anywhere to close</div></div></div>
+<div id="useP" hidden><div class="uh"><b>Time on the app</b><button id="useX" type="button">Close</button></div><div class="wrap" id="useB"></div></div>
+<main class="wrap">
+<section class="view" id="v-today"></section>
+<section class="view" id="v-notes"></section>
+<section class="view" id="v-review"></section>
+<section class="view" id="v-test"></section>
+<section class="view" id="v-map"></section>
+<section class="view" id="v-target"></section>
+<section class="view" id="v-extra"></section>
+<section class="view" id="v-settings"></section>
+<section class="view" id="v-progress"></section>
+<section class="view" id="v-apply"></section>
+<p class="note" style="padding:8px 0 20px">CA Inter Daily · /*VERSION*/ · ICAI Intermediate (new scheme), direct entry.</p>
+</main>
+<script>
+@@include js/00-prelude.js@@
+@@include js/10-core.js@@
+@@include js/12-store.js@@
+@@include js/15-settings.js@@
+@@include js/20-progress.js@@
+@@include js/22-mastery.js@@
+@@include js/24-diag.js@@
+@@include js/25-srs.js@@
+@@include js/30-chrome.js@@
+@@include js/38-plan.js@@
+@@include js/40-today.js@@
+@@include js/45-notes.js@@
+@@include js/50-review.js@@
+@@include js/60-tests.js@@
+@@include js/62-custom.js@@
+@@include js/63-apply.js@@
+@@include js/65-papers.js@@
+@@include js/70-map-extras.js@@
+@@include js/75-progress.js@@
+@@include js/80-target.js@@
+@@include js/90-router.js@@
+@@include js/95-widgets.js@@
+@@include js/99-close.js@@
+</script>
+<script>
+@@include js/usage.js@@
+</script>
+<script>
+@@include js/header.js@@
+</script>
+<script>
+@@include js/keys.js@@
+</script>
+</body>
+</html>

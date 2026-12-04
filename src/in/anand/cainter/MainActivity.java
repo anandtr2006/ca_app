@@ -17,6 +17,22 @@ import android.widget.Toast;
 public class MainActivity extends Activity implements ValueCallback {
     private WebView web;
     private long lastBack = 0;
+    private ValueCallback<android.net.Uri[]> pick;
+
+    /** v3.0 BACKUP RULE: the file picker opened by Chooser waits here for its result. */
+    void setPick(ValueCallback<android.net.Uri[]> cb) {
+        if (pick != null && cb != null) pick.onReceiveValue(null);
+        pick = cb;
+    }
+
+    @Override
+    protected void onActivityResult(int req, int res, android.content.Intent data) {
+        super.onActivityResult(req, res, data);
+        if (req != Chooser.REQ || pick == null) return;
+        android.net.Uri u = (res == RESULT_OK && data != null) ? data.getData() : null;
+        pick.onReceiveValue(u != null ? new android.net.Uri[]{u} : null);
+        pick = null;
+    }
 
     @Override
     protected void onCreate(Bundle saved) {
@@ -40,6 +56,7 @@ public class MainActivity extends Activity implements ValueCallback {
         br.setWeb(web);
         web.addJavascriptInterface(br, "Android");
         web.setWebViewClient(new LinkClient(this));
+        web.setWebChromeClient(new Chooser(this));
         setContentView(web);
         if (saved != null) web.restoreState(saved);
         else web.loadUrl("file:///android_asset/index.html" + ("target".equals(getIntent().getStringExtra("go")) ? "#target" : ""));

@@ -51,6 +51,34 @@ public class Bridge {
     @JavascriptInterface
     public boolean testNotify() { return Reminder.post(ctx, true); }
 
+    /** v3.0 BACKUP RULE: writes a backup file to Downloads/CA Inter (Android 10+, no permission needed); on older
+     *  phones to the app's own Download folder. Returns a sentence for the page to show. */
+    @JavascriptInterface
+    public String saveFile(String name, String text) {
+        try {
+            byte[] b = text.getBytes("UTF-8");
+            if (android.os.Build.VERSION.SDK_INT >= 29) {
+                android.content.ContentValues v = new android.content.ContentValues();
+                v.put(android.provider.MediaStore.MediaColumns.DISPLAY_NAME, name);
+                v.put(android.provider.MediaStore.MediaColumns.MIME_TYPE, "application/json");
+                v.put(android.provider.MediaStore.MediaColumns.RELATIVE_PATH, android.os.Environment.DIRECTORY_DOWNLOADS + "/CA Inter");
+                android.content.ContentResolver cr = ctx.getContentResolver();
+                android.net.Uri u = cr.insert(android.provider.MediaStore.Downloads.EXTERNAL_CONTENT_URI, v);
+                if (u == null) return "Could not save the file.";
+                java.io.OutputStream o = cr.openOutputStream(u);
+                try { o.write(b); } finally { o.close(); }
+                return "Saved to Downloads/CA Inter/" + name;
+            }
+            java.io.File d = ctx.getExternalFilesDir(android.os.Environment.DIRECTORY_DOWNLOADS);
+            if (d == null) d = ctx.getFilesDir();
+            d.mkdirs();
+            java.io.File f = new java.io.File(d, name);
+            java.io.FileOutputStream o = new java.io.FileOutputStream(f);
+            try { o.write(b); } finally { o.close(); }
+            return "Saved to " + f.getAbsolutePath();
+        } catch (Exception e) { return "Could not save the file: " + e.getMessage(); }
+    }
+
     @JavascriptInterface
     public void copy(String text) {
         ClipboardManager cm = (ClipboardManager) ctx.getSystemService(Context.CLIPBOARD_SERVICE);

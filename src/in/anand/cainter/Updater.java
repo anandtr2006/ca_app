@@ -37,7 +37,7 @@ import java.net.URL;
  * Bump SHELL whenever anything outside content/app.html and the day content changes.
  */
 public class Updater {
-    public static final int SHELL = 1;  // 1 = CA Inter Daily 2.0 (first APFC-style shell). Bump when Java, manifest or resources change.
+    public static final int SHELL = 2;  // 1 = CA Inter Daily 2.0 (first APFC-style shell); 2 = 3.0 (backup file save and file picker). Bump when Java, manifest or resources change.
     static final String API = "https://raw.githubusercontent.com/anandtr2006/ca_app/live/";
     static final String RAW = "application/vnd.github.raw+json";
 

@@ -1,0 +1,2 @@
+/* 1.31.1 WIDE SCREEN RULE: on the website, Escape does what the phone's Back does (close what is open, else one screen back) */
+(function(){if(window.Android)return;addEventListener("keydown",e=>{if(e.key!=="Escape"||e.defaultPrevented)return;if(document.documentElement.classList.contains("pk-open"))return;const t=e.target;if(t&&/INPUT|TEXTAREA/.test(t.tagName)&&t.id!=="srQ")return;try{window.appBack&&appBack()}catch(x){}})})();

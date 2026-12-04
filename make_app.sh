@@ -6,6 +6,7 @@ cd "$(dirname "$0")"
 read -r VC VN < VERSION
 LABEL=${1:-v$VN}
 rm -rf build_data; mkdir -p build_data assets
+python3 ids.py   # PERMANENT ID RULE: every question and flashcard carries a permanent id
 while IFS=$'\t' read -r d title meta; do
   [ -z "$d" ] && continue
   dd=$(printf %02d "$d")
@@ -23,7 +24,11 @@ import json,glob,sys
 days={}
 for f in sorted(glob.glob('build_data/day*.json')):
     d=json.load(open(f,encoding='utf-8')); days[str(d['day'])]=d
-s=open('content/app.html',encoding='utf-8').read()
+import re,os
+# The page is assembled from content/app/shell.html: each line "@@include path@@" is replaced by that file
+# (css/*.css: interface styles; js/*.js: core and storage, progress and mastery, spaced review, views, router).
+def inc(m): return open(os.path.join('content/app', m.group(1)), encoding='utf-8').read().rstrip('\n')
+s=re.sub(r'^@@include (\S+)@@$', inc, open('content/app/shell.html',encoding='utf-8').read(), flags=re.M)
 j=json.dumps(days,ensure_ascii=False).replace('</','<\\/')
 x=open('build_data/extras.json',encoding='utf-8').read().strip().replace('</','<\\/')
 s=s.replace('/*DAYS_JSON*/{}',j).replace('/*EXTRAS_JSON*/[]',x).replace('/*VERSION*/',sys.argv[1]).replace('/*VC*/0',sys.argv[2])

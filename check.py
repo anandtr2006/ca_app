@@ -38,7 +38,7 @@ with sync_playwright() as p:
         if bj['n']: ok = False; nb[0] += bj['n']; print('  day', d, 'branch hangs below its last item:', bj['n'], bj['ex'], '  <-- CHECK')
         if mk['n']: print('  day', d, 'list markers touching text:', mk['n'], mk['ex'])
         pg.goto(u + '#test'); pg.reload(); pg.wait_for_timeout(200)
-        sets = pg.eval_on_selector_all('#v-test .set', 'e=>e.map(x=>x.dataset.s)'); tot = 0
+        sets = pg.eval_on_selector_all('#v-test .set[data-s]', 'e=>e.map(x=>x.dataset.s)'); tot = 0
         for s in sets:
             pg.click(f'#v-test .set[data-s="{s}"]'); pg.wait_for_timeout(100)
             n = len(pg.query_selector_all('#v-test .q button.opt[data-o="0"]')); tot += n

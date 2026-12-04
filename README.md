@@ -8,7 +8,8 @@ Plan: Group I in September 2027, Group II in January 2028. Day 1 is Monday 28-12
 
 | Path | What it holds |
 | --- | --- |
-| `content/app.html` | The whole app page (tabs Today, Notes, Review, Tests, Target, menu). `make_app.sh` injects the days into it. |
+| `content/app/` | The app page in modules (v3.0): `shell.html` (markup, `@@include` lines), `css/`, and `js/` (00-prelude … 99-close, loaded in that order). `make_app.sh` joins them and injects the days. Tabs: Today, Learn, Review, Tests, Progress; Settings and Target in the menu. |
+| `ids.py` | Gives every question and flashcard a permanent id (run by `make_app.sh`); saved progress is keyed by these ids. |
 | `content/dayNN.md`, `content/dayNN_q.json` | One study day: notes cards, and flashcards plus question sets. Format: `FORMAT.md`. |
 | `content/days.tsv` | One line per day: number, title, meta line with the date (dd-mm-yyyy). The Target tab plans each day on that date. |
 | `content/extras/` | Optional reading dossiers for the menu (`extras.tsv`). |

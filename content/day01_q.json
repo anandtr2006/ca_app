@@ -4,157 +4,183 @@
    "q": "When did ICAI constitute the Accounting Standards Board?",
    "a": "21 April 1977.",
    "r": "card-1",
-   "code": "ASB"
+   "code": "ASB",
+   "id": "d01-f-ffb344"
   },
   {
    "q": "Under which section of the Companies Act, 2013 does the Central Government prescribe Accounting Standards?",
    "a": "Sec. 133, in consultation with NFRA.",
    "r": "card-1",
-   "code": "S133"
+   "code": "S133",
+   "id": "d01-f-625308"
   },
   {
    "q": "From which accounting periods do the Companies (Accounting Standards) Rules, 2021 apply?",
    "a": "Periods commencing on or after 1 April 2021.",
    "r": "card-1",
-   "code": "R21"
+   "code": "R21",
+   "id": "d01-f-9c283a"
   },
   {
    "q": "Accounting Standards versus a statute: which prevails?",
    "a": "The statute; the enterprise discloses the departure.",
    "r": "card-1",
-   "code": "LAW"
+   "code": "LAW",
+   "id": "d01-f-d3e208"
   },
   {
    "q": "Name the three benefits of Accounting Standards.",
    "a": "{ls}Comparability|Fewer alternative treatments|More disclosure{/ls}",
    "r": "card-2",
-   "code": "BEN"
+   "code": "BEN",
+   "id": "d01-f-4066ec"
   },
   {
    "q": "Name the three limitations of Accounting Standards.",
    "a": "{ls}Hard choices between alternatives|Rigidity|Cannot override a statute{/ls}",
    "r": "card-2",
-   "code": "LIM"
+   "code": "LIM",
+   "id": "d01-f-bb00ae"
   },
   {
    "q": "Which document does the ASB issue for public comment?",
    "a": "The Exposure Draft.",
    "r": "card-3",
-   "code": "ED"
+   "code": "ED",
+   "id": "d01-f-fe0245"
   },
   {
    "q": "Who issues an Accounting Standard after the ASB finalises it?",
    "a": "The ICAI Council.",
    "r": "card-3",
-   "code": "CNL"
+   "code": "CNL",
+   "id": "d01-f-b87bfb"
   },
   {
    "q": "Who prepares the preliminary draft of a standard?",
    "a": "A study group constituted by the ASB.",
    "r": "card-3",
-   "code": "SG"
+   "code": "SG",
+   "id": "d01-f-39dab1"
   },
   {
    "q": "Framework versus an Accounting Standard: which prevails?",
    "a": "The Accounting Standard.",
    "r": "card-4",
-   "code": "FWK"
+   "code": "FWK",
+   "id": "d01-f-96afee"
   },
   {
    "q": "Objective of financial statements under the Framework?",
    "a": "Information useful for economic decisions on the following: {ls}Cash flows|Financial position|Performance{/ls}",
    "r": "card-4",
-   "code": "OBJ"
+   "code": "OBJ",
+   "id": "d01-f-f7282b"
   },
   {
    "q": "Four principal qualitative characteristics (Framework)?",
    "a": "{ls}Comparability|Relevance|Reliability|Understandability{/ls}",
    "r": "card-5",
-   "code": "QC"
+   "code": "QC",
+   "id": "d01-f-ebe3ba"
   },
   {
    "q": "Under the Framework, materiality is part of which characteristic?",
    "a": "Relevance.",
    "r": "card-5",
-   "code": "MAT"
+   "code": "MAT",
+   "id": "d01-f-194bc0"
   },
   {
    "q": "Three constraints on relevant and reliable information (Framework)?",
    "a": "{ls}Timeliness|Benefit versus cost|Balance between characteristics{/ls}",
    "r": "card-5",
-   "code": "CON"
+   "code": "CON",
+   "id": "d01-f-466240"
   },
   {
    "q": "Five elements of financial statements (Framework)?",
    "a": "{ls}Asset|Equity|Expense|Income|Liability{/ls}",
    "r": "card-6",
-   "code": "ELM"
+   "code": "ELM",
+   "id": "d01-f-498606"
   },
   {
    "q": "Framework definition of an asset?",
    "a": "A resource controlled as a result of past events, with expected future economic benefits.",
    "r": "card-6",
-   "code": "AST"
+   "code": "AST",
+   "id": "d01-f-80f775"
   },
   {
    "q": "Framework definition of equity?",
    "a": "The residual interest in assets after deducting all liabilities.",
    "r": "card-6",
-   "code": "EQ"
+   "code": "EQ",
+   "id": "d01-f-ce5448"
   },
   {
    "q": "Two conditions for recognising an element (Framework)?",
    "a": "A probable future economic benefit, and reliable measurement.",
    "r": "card-7",
-   "code": "REC"
+   "code": "REC",
+   "id": "d01-f-70f2f8"
   },
   {
    "q": "Four measurement bases (Framework)?",
    "a": "{ls}Historical cost|Current cost|Realisable (settlement) value|Present value{/ls}",
    "r": "card-7",
-   "code": "MB"
+   "code": "MB",
+   "id": "d01-f-dea8fa"
   },
   {
    "q": "Physical capital maintenance measures capital as what?",
    "a": "Operating capability.",
    "r": "card-7",
-   "code": "CM"
+   "code": "CM",
+   "id": "d01-f-56253a"
   },
   {
    "q": "Three fundamental accounting assumptions under AS 1?",
    "a": "{ls}Going concern|Consistency|Accrual{/ls}",
    "r": "card-8",
-   "code": "FAA"
+   "code": "FAA",
+   "id": "d01-f-48337c"
   },
   {
    "q": "Three considerations for selecting accounting policies under AS 1?",
    "a": "{ls}Prudence|Substance over form|Materiality{/ls}",
    "r": "card-8",
-   "code": "SEL"
+   "code": "SEL",
+   "id": "d01-f-0b87d0"
   },
   {
    "q": "Under AS 1, does disclosure cure a wrong accounting treatment?",
    "a": "No.",
    "r": "card-8",
-   "code": "CURE"
+   "code": "CURE",
+   "id": "d01-f-f48dc4"
   },
   {
    "q": "ICAI MSME test for non-company entities (from 1 April 2024): turnover and borrowing limits?",
    "a": "Turnover up to ₹250 crore; borrowings up to ₹50 crore at any time in the preceding year.",
    "r": "card-9",
-   "code": "MSME"
+   "code": "MSME",
+   "id": "d01-f-7b8974"
   },
   {
    "q": "Which standards do not apply to any MSME (ICAI 2024 scheme)?",
    "a": "{ls}AS 3|AS 17|AS 24{/ls}",
    "r": "card-10",
-   "code": "EXM"
+   "code": "EXM",
+   "id": "d01-f-72932a"
   },
   {
    "q": "Limits below which AS 18 and AS 28 do not apply to an MSME?",
    "a": "Turnover up to ₹50 crore and borrowings up to ₹10 crore.",
    "r": "card-10",
-   "code": "SML"
+   "code": "SML",
+   "id": "d01-f-f10b5a"
   }
  ],
  "sets": {
@@ -173,7 +199,8 @@
      ],
      "a": 0,
      "x": "ICAI constituted the ASB on 21 April 1977.",
-     "r": "card-1"
+     "r": "card-1",
+     "id": "d01-prac-d01a51"
     },
     {
      "s": "Q2",
@@ -186,7 +213,8 @@
      ],
      "a": 1,
      "x": "Sec. 133 of the Companies Act, 2013: the Central Government prescribes standards in consultation with NFRA.",
-     "r": "card-1"
+     "r": "card-1",
+     "id": "d01-prac-6fc305"
     },
     {
      "s": "Q3",
@@ -199,7 +227,8 @@
      ],
      "a": 2,
      "x": "The 2021 Rules apply from accounting periods commencing on or after 1 April 2021.",
-     "r": "card-1"
+     "r": "card-1",
+     "id": "d01-prac-933ba5"
     },
     {
      "s": "Q4",
@@ -212,7 +241,8 @@
      ],
      "a": 3,
      "x": "A standard cannot override a law.",
-     "r": "card-1"
+     "r": "card-1",
+     "id": "d01-prac-683a1b"
     },
     {
      "s": "Q5",
@@ -225,7 +255,8 @@
      ],
      "a": 0,
      "x": "Rigidity is a limitation; the others are benefits.",
-     "r": "card-2"
+     "r": "card-2",
+     "id": "d01-prac-e330cc"
     },
     {
      "s": "Q6",
@@ -238,7 +269,8 @@
      ],
      "a": 1,
      "x": "Comparability is the chief benefit.",
-     "r": "card-2"
+     "r": "card-2",
+     "id": "d01-prac-c4b646"
     },
     {
      "s": "Q7",
@@ -251,7 +283,8 @@
      ],
      "a": 2,
      "x": "The ED is issued for comment by members and the public.",
-     "r": "card-3"
+     "r": "card-3",
+     "id": "d01-prac-067ba1"
     },
     {
      "s": "Q8",
@@ -264,7 +297,8 @@
      ],
      "a": 3,
      "x": "The ASB submits the draft; the Council issues the standard.",
-     "r": "card-3"
+     "r": "card-3",
+     "id": "d01-prac-69a315"
     },
     {
      "s": "Q9",
@@ -277,7 +311,8 @@
      ],
      "a": 0,
      "x": "The ASB first identifies the area, then constitutes a study group.",
-     "r": "card-3"
+     "r": "card-3",
+     "id": "d01-prac-601974"
     },
     {
      "s": "Q10",
@@ -290,7 +325,8 @@
      ],
      "a": 1,
      "x": "The Framework is not a standard; the standard prevails.",
-     "r": "card-4"
+     "r": "card-4",
+     "id": "d01-prac-3c246f"
     },
     {
      "s": "Q11",
@@ -303,7 +339,8 @@
      ],
      "a": 2,
      "x": "Position, performance and cash flows, for economic decisions.",
-     "r": "card-4"
+     "r": "card-4",
+     "id": "d01-prac-90a47c"
     },
     {
      "s": "Q12",
@@ -316,7 +353,8 @@
      ],
      "a": 3,
      "x": "Materiality is part of relevance.",
-     "r": "card-5"
+     "r": "card-5",
+     "id": "d01-prac-e2e3dc"
     },
     {
      "s": "Q13",
@@ -329,7 +367,8 @@
      ],
      "a": 0,
      "x": "They are parts of reliability.",
-     "r": "card-5"
+     "r": "card-5",
+     "id": "d01-prac-2e9117"
     },
     {
      "s": "Q14",
@@ -342,7 +381,8 @@
      ],
      "a": 1,
      "x": "Timeliness, benefit vs cost and balance between characteristics are constraints.",
-     "r": "card-5"
+     "r": "card-5",
+     "id": "d01-prac-06852e"
     },
     {
      "s": "Q15",
@@ -355,7 +395,8 @@
      ],
      "a": 2,
      "x": "Understandability, relevance, reliability and comparability.",
-     "r": "card-5"
+     "r": "card-5",
+     "id": "d01-prac-73f745"
     },
     {
      "s": "Q16",
@@ -368,7 +409,8 @@
      ],
      "a": 3,
      "x": "Control, past event, expected future economic benefits.",
-     "r": "card-6"
+     "r": "card-6",
+     "id": "d01-prac-b1b986"
     },
     {
      "s": "Q17",
@@ -381,7 +423,8 @@
      ],
      "a": 0,
      "x": "Equity is the residual interest.",
-     "r": "card-6"
+     "r": "card-6",
+     "id": "d01-prac-9d4fa3"
     },
     {
      "s": "Q18",
@@ -394,7 +437,8 @@
      ],
      "a": 1,
      "x": "Owner contributions are excluded from income.",
-     "r": "card-6"
+     "r": "card-6",
+     "id": "d01-prac-3fcaa7"
     },
     {
      "s": "Q19",
@@ -407,7 +451,8 @@
      ],
      "a": 2,
      "x": "The four: historical cost, current cost, realisable (settlement) value, present value.",
-     "r": "card-7"
+     "r": "card-7",
+     "id": "d01-prac-eeecc1"
     },
     {
      "s": "Q20",
@@ -420,7 +465,8 @@
      ],
      "a": 3,
      "x": "Probability of benefit and reliable measurement.",
-     "r": "card-7"
+     "r": "card-7",
+     "id": "d01-prac-26cd6f"
     },
     {
      "s": "Q21",
@@ -433,7 +479,8 @@
      ],
      "a": 0,
      "x": "Operating capability = physical capital maintenance.",
-     "r": "card-7"
+     "r": "card-7",
+     "id": "d01-prac-599daa"
     },
     {
      "s": "Q22",
@@ -446,7 +493,8 @@
      ],
      "a": 1,
      "x": "Going concern, consistency and accrual are the assumptions.",
-     "r": "card-8"
+     "r": "card-8",
+     "id": "d01-prac-029b54"
     },
     {
      "s": "Q23",
@@ -459,7 +507,8 @@
      ],
      "a": 2,
      "x": "Presumed when followed; disclose when not followed.",
-     "r": "card-8"
+     "r": "card-8",
+     "id": "d01-prac-c16a2f"
     },
     {
      "s": "Q24",
@@ -472,7 +521,8 @@
      ],
      "a": 3,
      "x": "These three guide the selection of policies.",
-     "r": "card-8"
+     "r": "card-8",
+     "id": "d01-prac-3af216"
     },
     {
      "s": "Q25",
@@ -485,7 +535,8 @@
      ],
      "a": 0,
      "x": "The August 2024 scheme replaced Levels I to IV.",
-     "r": "card-9"
+     "r": "card-9",
+     "id": "d01-prac-88948e"
     },
     {
      "s": "Q26",
@@ -498,7 +549,8 @@
      ],
      "a": 1,
      "x": "Turnover above ₹250 crore fails the MSME test.",
-     "r": "card-9"
+     "r": "card-9",
+     "id": "d01-prac-920c6c"
     },
     {
      "s": "Q27",
@@ -511,7 +563,8 @@
      ],
      "a": 2,
      "x": "Two consecutive years of MSME status.",
-     "r": "card-9"
+     "r": "card-9",
+     "id": "d01-prac-139157"
     },
     {
      "s": "Q28",
@@ -524,7 +577,8 @@
      ],
      "a": 3,
      "x": "AS 3, AS 17 and AS 24 do not apply to any MSME.",
-     "r": "card-10"
+     "r": "card-10",
+     "id": "d01-prac-be566b"
     },
     {
      "s": "Q29",
@@ -537,7 +591,8 @@
      ],
      "a": 0,
      "x": "The smaller-MSME limits are ₹50 crore turnover and ₹10 crore borrowings.",
-     "r": "card-10"
+     "r": "card-10",
+     "id": "d01-prac-2c9e36"
     },
     {
      "s": "Q30",
@@ -550,7 +605,8 @@
      ],
      "a": 1,
      "x": "Same ceilings as the MSME test.",
-     "r": "card-10"
+     "r": "card-10",
+     "id": "d01-prac-e310fe"
     }
    ]
   },
@@ -569,7 +625,8 @@
      ],
      "a": 1,
      "x": "The borrowing limit applies at any time in the preceding year.",
-     "r": "card-9"
+     "r": "card-9",
+     "id": "d01-hard-49fcc3"
     },
     {
      "s": "H2",
@@ -582,7 +639,8 @@
      ],
      "a": 2,
      "x": "A holding or subsidiary of a non-MSME fails the test.",
-     "r": "card-9"
+     "r": "card-9",
+     "id": "d01-hard-2be4bc"
     },
     {
      "s": "H3",
@@ -595,7 +653,8 @@
      ],
      "a": 3,
      "x": "Apply from the current period; prior figures are not revised; disclose.",
-     "r": "card-9"
+     "r": "card-9",
+     "id": "d01-hard-a64b34"
     },
     {
      "s": "H4",
@@ -608,7 +667,8 @@
      ],
      "a": 0,
      "x": "Borrowings above ₹10 crore: AS 18 and AS 28 apply; AS 3 never applies to an MSME.",
-     "r": "card-10"
+     "r": "card-10",
+     "id": "d01-hard-01bd04"
     },
     {
      "s": "H5",
@@ -621,7 +681,8 @@
      ],
      "a": 1,
      "x": "Disclose the change; where the amount is not ascertainable, say so.",
-     "r": "card-8"
+     "r": "card-8",
+     "id": "d01-hard-00079d"
     },
     {
      "s": "H6",
@@ -634,7 +695,8 @@
      ],
      "a": 2,
      "x": "Disclosure is no cure.",
-     "r": "card-8"
+     "r": "card-8",
+     "id": "d01-hard-7d7734"
     },
     {
      "s": "H7",
@@ -647,7 +709,8 @@
      ],
      "a": 3,
      "x": "Distributions to owners are excluded from expenses.",
-     "r": "card-6"
+     "r": "card-6",
+     "id": "d01-hard-5e7627"
     },
     {
      "s": "H8",
@@ -660,7 +723,8 @@
      ],
      "a": 0,
      "x": "Undue delay makes information lose relevance.",
-     "r": "card-5"
+     "r": "card-5",
+     "id": "d01-hard-36e074"
     },
     {
      "s": "H9",
@@ -673,7 +737,8 @@
      ],
      "a": 1,
      "x": "Specified bodies include MCA, SEBI, C&AG, RBI, CBDT, ICSI, ICMAI.",
-     "r": "card-3"
+     "r": "card-3",
+     "id": "d01-hard-60c794"
     },
     {
      "s": "H10",
@@ -686,7 +751,8 @@
      ],
      "a": 2,
      "x": "Ind AS companies follow the 2015 Ind AS Rules.",
-     "r": "card-1"
+     "r": "card-1",
+     "id": "d01-hard-ac0972"
     }
    ]
   },
@@ -705,7 +771,8 @@
      ],
      "a": 2,
      "x": "Two consecutive years as an MSME first.",
-     "r": "s8a"
+     "r": "s8a",
+     "id": "d01-curve-12658d"
     },
     {
      "s": "C2",
@@ -718,7 +785,8 @@
      ],
      "a": 3,
      "x": "Owner contributions are not income.",
-     "r": "s8a"
+     "r": "s8a",
+     "id": "d01-curve-d32296"
     },
     {
      "s": "C3",
@@ -731,7 +799,8 @@
      ],
      "a": 0,
      "x": "A standard cannot override a statute.",
-     "r": "s8a"
+     "r": "s8a",
+     "id": "d01-curve-1a80e4"
     }
    ]
   },
@@ -750,7 +819,8 @@
      ],
      "a": 3,
      "x": "NFRA is consulted under Sec. 133.",
-     "r": "card-1"
+     "r": "card-1",
+     "id": "d01-ret-3508f3"
     },
     {
      "s": "R2",
@@ -763,7 +833,8 @@
      ],
      "a": 0,
      "x": "The ASB formulates AS.",
-     "r": "card-1"
+     "r": "card-1",
+     "id": "d01-ret-9daea9"
     },
     {
      "s": "R3",
@@ -776,7 +847,8 @@
      ],
      "a": 1,
      "x": "Non-Ind AS companies follow the 2021 AS Rules.",
-     "r": "card-1"
+     "r": "card-1",
+     "id": "d01-ret-8c59aa"
     },
     {
      "s": "R4",
@@ -789,7 +861,8 @@
      ],
      "a": 2,
      "x": "Rigidity.",
-     "r": "card-2"
+     "r": "card-2",
+     "id": "d01-ret-0cf201"
     },
     {
      "s": "R5",
@@ -802,7 +875,8 @@
      ],
      "a": 3,
      "x": "More disclosure is a benefit.",
-     "r": "card-2"
+     "r": "card-2",
+     "id": "d01-ret-e31333"
     },
     {
      "s": "R6",
@@ -815,7 +889,8 @@
      ],
      "a": 0,
      "x": "The Exposure Draft.",
-     "r": "card-3"
+     "r": "card-3",
+     "id": "d01-ret-1eb13a"
     },
     {
      "s": "R7",
@@ -828,7 +903,8 @@
      ],
      "a": 1,
      "x": "The study group prepares the preliminary draft.",
-     "r": "card-3"
+     "r": "card-3",
+     "id": "d01-ret-96fe60"
     },
     {
      "s": "R8",
@@ -841,7 +917,8 @@
      ],
      "a": 2,
      "x": "It guides; it is not a standard.",
-     "r": "card-4"
+     "r": "card-4",
+     "id": "d01-ret-fcd7b6"
     },
     {
      "s": "R9",
@@ -854,7 +931,8 @@
      ],
      "a": 3,
      "x": "Owners' personal wealth is outside the statements.",
-     "r": "card-4"
+     "r": "card-4",
+     "id": "d01-ret-08ed3a"
     },
     {
      "s": "R10",
@@ -867,7 +945,8 @@
      ],
      "a": 0,
      "x": "Reliability.",
-     "r": "card-5"
+     "r": "card-5",
+     "id": "d01-ret-2fc043"
     },
     {
      "s": "R11",
@@ -880,7 +959,8 @@
      ],
      "a": 1,
      "x": "Consistency and disclosure of policies.",
-     "r": "card-5"
+     "r": "card-5",
+     "id": "d01-ret-4793fb"
     },
     {
      "s": "R12",
@@ -893,7 +973,8 @@
      ],
      "a": 2,
      "x": "True and fair view.",
-     "r": "card-5"
+     "r": "card-5",
+     "id": "d01-ret-4344ec"
     },
     {
      "s": "R13",
@@ -906,7 +987,8 @@
      ],
      "a": 3,
      "x": "Benefit vs cost is a constraint.",
-     "r": "card-5"
+     "r": "card-5",
+     "id": "d01-ret-20fb2e"
     },
     {
      "s": "R14",
@@ -919,7 +1001,8 @@
      ],
      "a": 0,
      "x": "Liability definition.",
-     "r": "card-6"
+     "r": "card-6",
+     "id": "d01-ret-c2ba5a"
     },
     {
      "s": "R15",
@@ -932,7 +1015,8 @@
      ],
      "a": 1,
      "x": "Income definition.",
-     "r": "card-6"
+     "r": "card-6",
+     "id": "d01-ret-9b224c"
     },
     {
      "s": "R16",
@@ -945,7 +1029,8 @@
      ],
      "a": 2,
      "x": "Asset, liability, equity, income, expense.",
-     "r": "card-6"
+     "r": "card-6",
+     "id": "d01-ret-afb907"
     },
     {
      "s": "R17",
@@ -958,7 +1043,8 @@
      ],
      "a": 3,
      "x": "Reliable measurement is a recognition condition.",
-     "r": "card-7"
+     "r": "card-7",
+     "id": "d01-ret-eb8a51"
     },
     {
      "s": "R18",
@@ -971,7 +1057,8 @@
      ],
      "a": 0,
      "x": "Constant purchasing power is financial capital maintenance.",
-     "r": "card-7"
+     "r": "card-7",
+     "id": "d01-ret-62b95d"
     },
     {
      "s": "R19",
@@ -984,7 +1071,8 @@
      ],
      "a": 1,
      "x": "Realisable (settlement) value is one of the four.",
-     "r": "card-7"
+     "r": "card-7",
+     "id": "d01-ret-621097"
     },
     {
      "s": "R20",
@@ -997,7 +1085,8 @@
      ],
      "a": 2,
      "x": "Followed assumptions are presumed.",
-     "r": "card-8"
+     "r": "card-8",
+     "id": "d01-ret-840672"
     },
     {
      "s": "R21",
@@ -1010,7 +1099,8 @@
      ],
      "a": 3,
      "x": "One place.",
-     "r": "card-8"
+     "r": "card-8",
+     "id": "d01-ret-22c055"
     },
     {
      "s": "R22",
@@ -1023,7 +1113,8 @@
      ],
      "a": 0,
      "x": "Accrual.",
-     "r": "card-8"
+     "r": "card-8",
+     "id": "d01-ret-928bf6"
     },
     {
      "s": "R23",
@@ -1036,7 +1127,8 @@
      ],
      "a": 1,
      "x": "Net worth is not a condition.",
-     "r": "card-9"
+     "r": "card-9",
+     "id": "d01-ret-7d458b"
     },
     {
      "s": "R24",
@@ -1049,7 +1141,8 @@
      ],
      "a": 2,
      "x": "Full compliance.",
-     "r": "card-9"
+     "r": "card-9",
+     "id": "d01-ret-5c6d0d"
     },
     {
      "s": "R25",
@@ -1062,7 +1155,8 @@
      ],
      "a": 3,
      "x": "Disclosure of MSME status.",
-     "r": "card-9"
+     "r": "card-9",
+     "id": "d01-ret-aababe"
     },
     {
      "s": "R26",
@@ -1075,7 +1169,8 @@
      ],
      "a": 0,
      "x": "AS 3, AS 17, AS 24.",
-     "r": "card-10"
+     "r": "card-10",
+     "id": "d01-ret-574767"
     },
     {
      "s": "R27",
@@ -1088,7 +1183,8 @@
      ],
      "a": 1,
      "x": "Value in use may be a reasonable estimate.",
-     "r": "card-10"
+     "r": "card-10",
+     "id": "d01-ret-1749bb"
     },
     {
      "s": "R28",
@@ -1101,7 +1197,8 @@
      ],
      "a": 2,
      "x": "Banks, FIs and insurers are excluded.",
-     "r": "card-10"
+     "r": "card-10",
+     "id": "d01-ret-1667fb"
     },
     {
      "s": "R29",
@@ -1114,7 +1211,8 @@
      ],
      "a": 3,
      "x": "It must first stay an MSME for two consecutive years.",
-     "r": "s8a"
+     "r": "s8a",
+     "id": "d01-ret-47f590"
     },
     {
      "s": "R30",
@@ -1127,7 +1225,8 @@
      ],
      "a": 0,
      "x": "Distributions to owners are not expenses.",
-     "r": "s8a"
+     "r": "s8a",
+     "id": "d01-ret-7cbf3c"
     }
    ]
   },
@@ -1146,7 +1245,8 @@
      ],
      "a": 1,
      "x": "Prudence is a consideration for selecting policies.",
-     "r": "s8"
+     "r": "s8",
+     "id": "d01-card-b4f801"
     },
     {
      "s": "K2",
@@ -1159,7 +1259,8 @@
      ],
      "a": 2,
      "x": "The August 2024 scheme superseded the Levels.",
-     "r": "s8"
+     "r": "s8",
+     "id": "d01-card-0a8e62"
     },
     {
      "s": "K3",
@@ -1172,7 +1273,8 @@
      ],
      "a": 3,
      "x": "The law prevails over a standard.",
-     "r": "card-2"
+     "r": "card-2",
+     "id": "d01-card-4ea3aa"
     },
     {
      "s": "K4",
@@ -1185,7 +1287,8 @@
      ],
      "a": 0,
      "x": "The Framework lists investors, employees, lenders, suppliers, customers, government and the public.",
-     "r": "card-4"
+     "r": "card-4",
+     "id": "d01-card-50392e"
     },
     {
      "s": "K5",
@@ -1198,7 +1301,8 @@
      ],
      "a": 1,
      "x": "Historical cost is the most common basis.",
-     "r": "card-7"
+     "r": "card-7",
+     "id": "d01-card-6baeaa"
     },
     {
      "s": "K6",
@@ -1211,7 +1315,93 @@
      ],
      "a": 2,
      "x": "Banks, FIs and insurers are excluded.",
-     "r": "card-9"
+     "r": "card-9",
+     "id": "d01-card-cc263d"
+    }
+   ]
+  },
+  "apply": {
+   "name": "Exercises",
+   "q": [
+    {
+     "type": "recall",
+     "q": "Without looking: name the four principal qualitative characteristics of financial statements in the Framework.",
+     "a": "Understandability, relevance, reliability and comparability.",
+     "r": "card-5",
+     "id": "d01-apply-e8ccc3"
+    },
+    {
+     "type": "recall",
+     "q": "Which three Accounting Standards do not apply to any MSME (non-company entity)?",
+     "a": "AS 3 Cash Flow Statements, AS 17 Segment Reporting and AS 24 Discontinuing Operations.",
+     "r": "card-10",
+     "id": "d01-apply-f75de4"
+    },
+    {
+     "type": "num",
+     "q": "Under financial capital maintenance in money terms: a proprietor's capital was ₹5,00,000 at the start of the year and ₹6,50,000 at the end. During the year the proprietor brought in ₹50,000 more and withdrew ₹20,000. What is the profit for the year?",
+     "ans": 120000,
+     "unit": "₹",
+     "x": "Profit = closing capital − opening capital − contributions + distributions = 6,50,000 − 5,00,000 − 50,000 + 20,000 = ₹1,20,000. Contributions from owners are not income, and distributions to owners are not expenses.",
+     "r": "card-7",
+     "id": "d01-apply-0ef574"
+    },
+    {
+     "type": "num",
+     "q": "Under financial capital maintenance in constant purchasing power: opening capital is ₹1,00,000, the general price index rises by 10% during the year, and closing capital is ₹1,25,000. There were no contributions or withdrawals. What is the profit?",
+     "ans": 15000,
+     "unit": "₹",
+     "x": "Capital to maintain = 1,00,000 × 1.10 = ₹1,10,000. Profit = 1,25,000 − 1,10,000 = ₹15,000. The other ₹10,000 is a capital maintenance adjustment, not profit.",
+     "r": "card-7",
+     "id": "d01-apply-7360de"
+    },
+    {
+     "type": "je",
+     "q": "Salary of ₹30,000 for March is unpaid on 31 March, the year end. Under the accrual assumption of AS 1, pass the entry.",
+     "accts": [
+      "Salary A/c",
+      "Outstanding Salary A/c",
+      "Prepaid Salary A/c",
+      "Cash A/c",
+      "Capital A/c"
+     ],
+     "lines": [
+      {
+       "dr": "Salary A/c",
+       "cr": "Outstanding Salary A/c",
+       "amt": 30000
+      }
+     ],
+     "x": "Accrual: the expense belongs to the period in which it is incurred, not the one in which cash moves. Salary A/c Dr 30,000 To Outstanding Salary A/c 30,000; the outstanding salary is a liability in the balance sheet.",
+     "r": "card-8",
+     "id": "d01-apply-3dcae0"
+    },
+    {
+     "type": "desc",
+     "q": "Distinguish the fundamental accounting assumptions from the considerations in the selection of accounting policies under AS 1. When must an enterprise disclose an assumption?",
+     "model": "AS 1 names three fundamental assumptions: going concern, consistency and accrual. They are presumed, so an enterprise that follows them need not disclose them; it discloses only the fact that one is not followed. Prudence, substance over form and materiality are not assumptions: they are the considerations that guide the selection of accounting policies. All significant policies are disclosed in one place, and disclosing a wrong treatment does not correct it.",
+     "pts": [
+      "Names the three assumptions: going concern, consistency, accrual",
+      "Says they are presumed and need no disclosure when followed",
+      "Says disclosure is needed when an assumption is not followed",
+      "Names prudence, substance over form and materiality as considerations, not assumptions",
+      "Adds that disclosure does not cure a wrong treatment"
+     ],
+     "r": "card-8",
+     "id": "d01-apply-37750e"
+    },
+    {
+     "type": "desc",
+     "q": "A partnership firm (unlisted, not a bank) had turnover of ₹180 crore last year, but its borrowings touched ₹60 crore for a month in that year. Is it an MSME under ICAI's scheme from 1 April 2024? What follows?",
+     "model": "No. A non-company entity is an MSME only if it meets every condition, and one of them is that borrowings must not exceed ₹50 crore at any time in the immediately preceding accounting year. Borrowings of ₹60 crore at any point break that test, even though turnover is within ₹250 crore. The firm is therefore a Large entity and must comply with all the Accounting Standards in full, including AS 3, AS 17 and AS 24.",
+     "pts": [
+      "Concludes it is not an MSME",
+      "Applies the borrowing limit of ₹50 crore at any time in the preceding year",
+      "Notes the turnover test (₹250 crore) is met but all conditions are needed",
+      "Calls it a Large entity that follows all standards in full"
+     ],
+     "r": "card-9",
+     "id": "d01-apply-3959b0"
     }
    ]
   }
