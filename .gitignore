@@ -4,3 +4,7 @@ out/
 *.jks
 *.keystore
 *.apk
+build/
+build_data/
+assets/index.html
+__pycache__/

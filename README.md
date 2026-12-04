@@ -1,50 +1,37 @@
-# CA Inter Prep
+# CA Inter Daily
 
-An offline Android practice app for the ICAI CA Intermediate exam (new scheme): six papers, spaced-repetition MCQ review, flashcards, timed mocks and a 55-week study roadmap (Group I in September 2027, Group II in January 2028).
+An offline Android study app for the ICAI CA Intermediate exam (new scheme, direct entry), built the same way as the APFC Daily app: one new study day every morning, with notes cards, flashcards, spaced review, tests, retention papers, a Target tab with reminders, and an in-app **Check for updates**.
 
-The app is a small web app (HTML, CSS, JavaScript) inside a one-screen Android WebView. Progress is saved on the phone only (`localStorage`); the More tab has a backup code.
+Plan: Group I in September 2027, Group II in January 2028. Day 1 is Monday 28-12-2026.
 
-## Layout
+## How it fits together
 
 | Path | What it holds |
 | --- | --- |
-| `app/assets/index.html` | App shell; defines the `Q()` and `F()` helpers |
-| `app/assets/app.js` | Screens: Today, Papers, Mock, Roadmap, More; review scheduling |
-| `app/assets/syllabus.js` | Papers and chapters |
-| `app/assets/roadmap.js` | Start date, phases and weekly tasks |
-| `app/assets/data/p1.js` to `p6.js` | Question bank, one file per paper |
-| `app/assets/data/flash.js` | Flashcards |
-| `app/src/` | Android activity (WebView wrapper) |
-| `app/icon.png` | Launcher icon |
-| `scripts/` | APK packer and signer (no Android SDK needed) |
+| `content/app.html` | The whole app page (tabs Today, Notes, Review, Tests, Target, menu). `make_app.sh` injects the days into it. |
+| `content/dayNN.md`, `content/dayNN_q.json` | One study day: notes cards, and flashcards plus question sets. Format: `FORMAT.md`. |
+| `content/days.tsv` | One line per day: number, title, meta line with the date (dd-mm-yyyy). The Target tab plans each day on that date. |
+| `content/extras/` | Optional reading dossiers for the menu (`extras.tsv`). |
+| `src/in/anand/cainter/` | Android shell: WebView, updater, reminders. Top-level classes only, no lambdas. |
+| `tools_src/` | APK packer (`mkapk.py`, holds the manifest), signer (`Sign.java`), `fetch-tools.sh`. No Android SDK needed. |
+| `res/icon.png` | Launcher icon. |
 
-## Adding questions
+## Daily pipeline
 
-In the paper's data file:
+1. **05:45 IST, notes run**: writes `dayNN.md` and `dayNN_q.json`, runs `lint_day.py`, then `bash push_day.sh dayNN.md dayNN_q.json` (commits to `main`).
+2. **06:45 IST, build run**: `bash pull_day.sh NN`, bump `VERSION`, `./make_app.sh`, `python3 check.py NN`, `./build.sh`, `bash sync_repo.sh`.
+3. `sync_repo.sh` calls `publish_live.sh`, which force-pushes one commit to the branch `live` with `version.json`, `index.html` and `CA-Inter-Daily.apk`. The phone reads them from raw.githubusercontent.com (this repo is public, so no token is in the app).
+   - Only the page changed: the app swaps in the new page and keeps progress.
+   - `SHELL` in `Updater.java` went up: the app downloads and installs the new APK.
 
-```js
-Q(p, "as1", "Question text?", ["Option A", "Option B", "Option C", "Option D"], 1, "Explanation.");
-F("P1", "as1", "Card front", "Card back");
+## Build
+
+```
+./make_app.sh                       # content -> assets/index.html
+CHROME=/opt/pw-browsers/chromium python3 check.py     # smoke test at phone width (pip install playwright markdown)
+KEYSTORE=/path/cainter.p12 KEYSTORE_PASS=... ./build.sh   # signed CA-Inter-Daily.apk
 ```
 
-- The second argument is a chapter id from `syllabus.js`.
-- The answer index counts from 0 as written. The app shuffles option order per question, so you can always put the right answer anywhere.
-- A question's progress is keyed on its text, so editing the wording resets that one question's review history.
+The signing key and its password are kept outside this repository. Every build must use the same key, or Android refuses the update.
 
-Open `app/assets/index.html` in a desktop browser to check changes before building.
-
-## Building the APK
-
-Needs JDK 17 or later, Python 3 and curl.
-
-```sh
-KEYSTORE=/path/to/cainter.p12 KEYSTORE_PASS=... ./build.sh 2 1.1
-```
-
-- Raise the version code (first argument) on every release, or Android will refuse to update.
-- Sign every release with the same key, or the phone will not install it over the old app. The key is not in this repository: it is kept in the CA Exam project files (`ca-inter-app/signing/cainter.p12`). Never commit it.
-- The script downloads `android.jar` (API 16 stubs), `dx` and `apksig` from Maven Central into `tools/`, builds `classes.dex`, writes the binary manifest and a one-entry resource table by hand (`scripts/mkapk.py`), and signs with APK Signature Scheme v2. Minimum Android 7.0, target API 34.
-
-## Content notes
-
-Questions follow the ICAI syllabus for the May 2027 / September 2027 / January 2028 exams. Income-tax questions use the Income-tax Act, 2025 (tax year 2026-27). Rates and thresholds were current in December 2026: check them against the ICAI statutory update for each attempt.
+The first version (v1.0, a static question bank of 317 MCQs) is in commit `997c528`. The daily runs reuse its questions on the matching chapters.

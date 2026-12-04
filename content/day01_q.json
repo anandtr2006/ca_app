@@ -1,0 +1,1219 @@
+{
+ "flash": [
+  {
+   "q": "When did ICAI constitute the Accounting Standards Board?",
+   "a": "21 April 1977.",
+   "r": "card-1",
+   "code": "ASB"
+  },
+  {
+   "q": "Under which section of the Companies Act, 2013 does the Central Government prescribe Accounting Standards?",
+   "a": "Sec. 133, in consultation with NFRA.",
+   "r": "card-1",
+   "code": "S133"
+  },
+  {
+   "q": "From which accounting periods do the Companies (Accounting Standards) Rules, 2021 apply?",
+   "a": "Periods commencing on or after 1 April 2021.",
+   "r": "card-1",
+   "code": "R21"
+  },
+  {
+   "q": "Accounting Standards versus a statute: which prevails?",
+   "a": "The statute; the enterprise discloses the departure.",
+   "r": "card-1",
+   "code": "LAW"
+  },
+  {
+   "q": "Name the three benefits of Accounting Standards.",
+   "a": "{ls}Comparability|Fewer alternative treatments|More disclosure{/ls}",
+   "r": "card-2",
+   "code": "BEN"
+  },
+  {
+   "q": "Name the three limitations of Accounting Standards.",
+   "a": "{ls}Hard choices between alternatives|Rigidity|Cannot override a statute{/ls}",
+   "r": "card-2",
+   "code": "LIM"
+  },
+  {
+   "q": "Which document does the ASB issue for public comment?",
+   "a": "The Exposure Draft.",
+   "r": "card-3",
+   "code": "ED"
+  },
+  {
+   "q": "Who issues an Accounting Standard after the ASB finalises it?",
+   "a": "The ICAI Council.",
+   "r": "card-3",
+   "code": "CNL"
+  },
+  {
+   "q": "Who prepares the preliminary draft of a standard?",
+   "a": "A study group constituted by the ASB.",
+   "r": "card-3",
+   "code": "SG"
+  },
+  {
+   "q": "Framework versus an Accounting Standard: which prevails?",
+   "a": "The Accounting Standard.",
+   "r": "card-4",
+   "code": "FWK"
+  },
+  {
+   "q": "Objective of financial statements under the Framework?",
+   "a": "Information useful for economic decisions on the following: {ls}Cash flows|Financial position|Performance{/ls}",
+   "r": "card-4",
+   "code": "OBJ"
+  },
+  {
+   "q": "Four principal qualitative characteristics (Framework)?",
+   "a": "{ls}Comparability|Relevance|Reliability|Understandability{/ls}",
+   "r": "card-5",
+   "code": "QC"
+  },
+  {
+   "q": "Under the Framework, materiality is part of which characteristic?",
+   "a": "Relevance.",
+   "r": "card-5",
+   "code": "MAT"
+  },
+  {
+   "q": "Three constraints on relevant and reliable information (Framework)?",
+   "a": "{ls}Timeliness|Benefit versus cost|Balance between characteristics{/ls}",
+   "r": "card-5",
+   "code": "CON"
+  },
+  {
+   "q": "Five elements of financial statements (Framework)?",
+   "a": "{ls}Asset|Equity|Expense|Income|Liability{/ls}",
+   "r": "card-6",
+   "code": "ELM"
+  },
+  {
+   "q": "Framework definition of an asset?",
+   "a": "A resource controlled as a result of past events, with expected future economic benefits.",
+   "r": "card-6",
+   "code": "AST"
+  },
+  {
+   "q": "Framework definition of equity?",
+   "a": "The residual interest in assets after deducting all liabilities.",
+   "r": "card-6",
+   "code": "EQ"
+  },
+  {
+   "q": "Two conditions for recognising an element (Framework)?",
+   "a": "A probable future economic benefit, and reliable measurement.",
+   "r": "card-7",
+   "code": "REC"
+  },
+  {
+   "q": "Four measurement bases (Framework)?",
+   "a": "{ls}Historical cost|Current cost|Realisable (settlement) value|Present value{/ls}",
+   "r": "card-7",
+   "code": "MB"
+  },
+  {
+   "q": "Physical capital maintenance measures capital as what?",
+   "a": "Operating capability.",
+   "r": "card-7",
+   "code": "CM"
+  },
+  {
+   "q": "Three fundamental accounting assumptions under AS 1?",
+   "a": "{ls}Going concern|Consistency|Accrual{/ls}",
+   "r": "card-8",
+   "code": "FAA"
+  },
+  {
+   "q": "Three considerations for selecting accounting policies under AS 1?",
+   "a": "{ls}Prudence|Substance over form|Materiality{/ls}",
+   "r": "card-8",
+   "code": "SEL"
+  },
+  {
+   "q": "Under AS 1, does disclosure cure a wrong accounting treatment?",
+   "a": "No.",
+   "r": "card-8",
+   "code": "CURE"
+  },
+  {
+   "q": "ICAI MSME test for non-company entities (from 1 April 2024): turnover and borrowing limits?",
+   "a": "Turnover up to ₹250 crore; borrowings up to ₹50 crore at any time in the preceding year.",
+   "r": "card-9",
+   "code": "MSME"
+  },
+  {
+   "q": "Which standards do not apply to any MSME (ICAI 2024 scheme)?",
+   "a": "{ls}AS 3|AS 17|AS 24{/ls}",
+   "r": "card-10",
+   "code": "EXM"
+  },
+  {
+   "q": "Limits below which AS 18 and AS 28 do not apply to an MSME?",
+   "a": "Turnover up to ₹50 crore and borrowings up to ₹10 crore.",
+   "r": "card-10",
+   "code": "SML"
+  }
+ ],
+ "sets": {
+  "prac": {
+   "name": "Thirty practice questions",
+   "d": "ICAI MCQ style",
+   "q": [
+    {
+     "s": "Q1",
+     "q": "The Accounting Standards Board of ICAI was constituted on:",
+     "o": [
+      "21 April 1977",
+      "1 April 1973",
+      "16 February 2015",
+      "23 June 2021"
+     ],
+     "a": 0,
+     "x": "ICAI constituted the ASB on 21 April 1977.",
+     "r": "card-1"
+    },
+    {
+     "s": "Q2",
+     "q": "For companies, Accounting Standards are prescribed by:",
+     "o": [
+      "The ICAI Council under the Chartered Accountants Act, 1949",
+      "The Central Government under Sec. 133, in consultation with NFRA",
+      "SEBI under the Listing Obligations Regulations, 2015",
+      "The Registrar of Companies under Sec. 128"
+     ],
+     "a": 1,
+     "x": "Sec. 133 of the Companies Act, 2013: the Central Government prescribes standards in consultation with NFRA.",
+     "r": "card-1"
+    },
+    {
+     "s": "Q3",
+     "q": "The Companies (Accounting Standards) Rules, 2021 apply for accounting periods commencing on or after:",
+     "o": [
+      "1 April 2016",
+      "1 April 2024",
+      "1 April 2021",
+      "23 June 2022"
+     ],
+     "a": 2,
+     "x": "The 2021 Rules apply from accounting periods commencing on or after 1 April 2021.",
+     "r": "card-1"
+    },
+    {
+     "s": "Q4",
+     "q": "Where a statute requires a treatment different from an Accounting Standard:",
+     "o": [
+      "The standard prevails and the statute is ignored by the enterprise",
+      "The enterprise chooses whichever gives the higher profit figure",
+      "The auditor decides which one prevails for that year only",
+      "The statute prevails and the enterprise discloses the departure"
+     ],
+     "a": 3,
+     "x": "A standard cannot override a law.",
+     "r": "card-1"
+    },
+    {
+     "s": "Q5",
+     "q": "Which of the following is a limitation of Accounting Standards?",
+     "o": [
+      "They can bring rigidity by applying one rule to different circumstances",
+      "They improve comparability between enterprises over several years",
+      "They require additional disclosures beyond what the law requires",
+      "They reduce confusing variations in the treatment of transactions"
+     ],
+     "a": 0,
+     "x": "Rigidity is a limitation; the others are benefits.",
+     "r": "card-2"
+    },
+    {
+     "s": "Q6",
+     "q": "Which of the following is a benefit of standardisation?",
+     "o": [
+      "Standards can override the Companies Act, 2013 where needed",
+      "Comparability of financial statements of different enterprises",
+      "Standards remove the need for any auditor's judgement at all",
+      "Standards allow each enterprise to choose its own treatment freely"
+     ],
+     "a": 1,
+     "x": "Comparability is the chief benefit.",
+     "r": "card-2"
+    },
+    {
+     "s": "Q7",
+     "q": "In the ICAI standard-setting process, the Exposure Draft is issued for comments by:",
+     "o": [
+      "Only the members of the ICAI Council",
+      "Only the Ministry of Corporate Affairs",
+      "Members of ICAI and the public",
+      "Only the specified outside bodies"
+     ],
+     "a": 2,
+     "x": "The ED is issued for comment by members and the public.",
+     "r": "card-3"
+    },
+    {
+     "s": "Q8",
+     "q": "Who issues the final Accounting Standard in the ICAI process?",
+     "o": [
+      "The study group that prepared the preliminary draft",
+      "NFRA, after the public comment period closes",
+      "The Comptroller and Auditor General of India",
+      "The ICAI Council, on the draft submitted by the ASB"
+     ],
+     "a": 3,
+     "x": "The ASB submits the draft; the Council issues the standard.",
+     "r": "card-3"
+    },
+    {
+     "s": "Q9",
+     "q": "Which step comes first in the ICAI standard-setting process?",
+     "o": [
+      "Identification of the broad areas that need a standard",
+      "Issue of the Exposure Draft for public comment",
+      "Submission of the final draft to the ICAI Council",
+      "Notification of the standard under Sec. 133"
+     ],
+     "a": 0,
+     "x": "The ASB first identifies the area, then constitutes a study group.",
+     "r": "card-3"
+    },
+    {
+     "s": "Q10",
+     "q": "Where the Framework conflicts with an Accounting Standard:",
+     "o": [
+      "The Framework prevails over the standard",
+      "The Accounting Standard prevails",
+      "The enterprise may choose either one freely",
+      "The more conservative of the two prevails"
+     ],
+     "a": 1,
+     "x": "The Framework is not a standard; the standard prevails.",
+     "r": "card-4"
+    },
+    {
+     "s": "Q11",
+     "q": "The objective of financial statements under the Framework is to provide information about:",
+     "o": [
+      "Only the profit or loss for the period",
+      "Only the market value of the enterprise's shares",
+      "Financial position, performance and cash flows",
+      "Only the tax payable by the enterprise"
+     ],
+     "a": 2,
+     "x": "Position, performance and cash flows, for economic decisions.",
+     "r": "card-4"
+    },
+    {
+     "s": "Q12",
+     "q": "Materiality, under the Framework, is an aspect of:",
+     "o": [
+      "Understandability",
+      "Comparability",
+      "Timeliness",
+      "Relevance"
+     ],
+     "a": 3,
+     "x": "Materiality is part of relevance.",
+     "r": "card-5"
+    },
+    {
+     "s": "Q13",
+     "q": "Substance over form, neutrality and prudence are aspects of:",
+     "o": [
+      "Reliability",
+      "Relevance",
+      "Understandability",
+      "Comparability"
+     ],
+     "a": 0,
+     "x": "They are parts of reliability.",
+     "r": "card-5"
+    },
+    {
+     "s": "Q14",
+     "q": "Which of the following is a constraint on relevant and reliable information, not a principal characteristic?",
+     "o": [
+      "Comparability",
+      "Timeliness",
+      "Reliability",
+      "Understandability"
+     ],
+     "a": 1,
+     "x": "Timeliness, benefit vs cost and balance between characteristics are constraints.",
+     "r": "card-5"
+    },
+    {
+     "s": "Q15",
+     "q": "How many principal qualitative characteristics does the Framework name?",
+     "o": [
+      "Three",
+      "Five",
+      "Four",
+      "Six"
+     ],
+     "a": 2,
+     "x": "Understandability, relevance, reliability and comparability.",
+     "r": "card-5"
+    },
+    {
+     "s": "Q16",
+     "q": "Under the Framework, an asset is a resource:",
+     "o": [
+      "Legally owned by the enterprise, whatever the expected future economic benefits",
+      "Purchased by the enterprise for cash within the current accounting period",
+      "Shown in the balance sheet at its current market value at the year end",
+      "Controlled by the enterprise as a result of past events, with expected future benefits"
+     ],
+     "a": 3,
+     "x": "Control, past event, expected future economic benefits.",
+     "r": "card-6"
+    },
+    {
+     "s": "Q17",
+     "q": "Equity, under the Framework, is:",
+     "o": [
+      "The residual interest in assets after deducting all liabilities",
+      "The total of share capital and long-term borrowings together",
+      "The market value of all shares issued by the enterprise",
+      "The cash contributed by the owners during the current year"
+     ],
+     "a": 0,
+     "x": "Equity is the residual interest.",
+     "r": "card-6"
+    },
+    {
+     "s": "Q18",
+     "q": "A capital contribution by the owner is, under the Framework:",
+     "o": [
+      "Income, because it increases the enterprise's equity",
+      "Not income, because it is a contribution from an owner",
+      "An expense, because it is a cash flow from an owner",
+      "A liability, because the owner may withdraw it later"
+     ],
+     "a": 1,
+     "x": "Owner contributions are excluded from income.",
+     "r": "card-6"
+    },
+    {
+     "s": "Q19",
+     "q": "Which of the following is NOT one of the four measurement bases in the Framework?",
+     "o": [
+      "Historical cost",
+      "Current cost",
+      "Liquidation value",
+      "Present value"
+     ],
+     "a": 2,
+     "x": "The four: historical cost, current cost, realisable (settlement) value, present value.",
+     "r": "card-7"
+    },
+    {
+     "s": "Q20",
+     "q": "An item meeting the definition of an element is recognised when:",
+     "o": [
+      "The item is legally owned and has a positive market value today",
+      "Cash has been received or paid for the item during the period",
+      "The auditor has verified the item at the balance sheet date",
+      "A future benefit is probable and the item can be measured reliably"
+     ],
+     "a": 3,
+     "x": "Probability of benefit and reliable measurement.",
+     "r": "card-7"
+    },
+    {
+     "s": "Q21",
+     "q": "Measuring capital as operating capability is the concept of:",
+     "o": [
+      "Physical capital maintenance",
+      "Financial capital maintenance",
+      "Constant purchasing power capital",
+      "Money capital maintenance"
+     ],
+     "a": 0,
+     "x": "Operating capability = physical capital maintenance.",
+     "r": "card-7"
+    },
+    {
+     "s": "Q22",
+     "q": "Which of the following is a fundamental accounting assumption under AS 1?",
+     "o": [
+      "Prudence",
+      "Consistency",
+      "Materiality",
+      "Substance over form"
+     ],
+     "a": 1,
+     "x": "Going concern, consistency and accrual are the assumptions.",
+     "r": "card-8"
+    },
+    {
+     "s": "Q23",
+     "q": "Under AS 1, disclosure of a fundamental accounting assumption is required:",
+     "o": [
+      "Every year, in the notes to the accounts",
+      "Only when the auditor asks for it in writing",
+      "Only when the assumption is not followed",
+      "Never, whether or not it is followed"
+     ],
+     "a": 2,
+     "x": "Presumed when followed; disclose when not followed.",
+     "r": "card-8"
+    },
+    {
+     "s": "Q24",
+     "q": "Under AS 1, the considerations for selecting accounting policies are:",
+     "o": [
+      "Going concern, consistency and accrual",
+      "Relevance, reliability and comparability",
+      "Timeliness, cost-benefit and balance",
+      "Prudence, substance over form and materiality"
+     ],
+     "a": 3,
+     "x": "These three guide the selection of policies.",
+     "r": "card-8"
+    },
+    {
+     "s": "Q25",
+     "q": "From 1 April 2024, ICAI classifies non-company entities into:",
+     "o": [
+      "MSMEs and Large entities",
+      "Levels I, II, III and IV",
+      "SMCs and non-SMCs",
+      "Small, medium and large entities"
+     ],
+     "a": 0,
+     "x": "The August 2024 scheme replaced Levels I to IV.",
+     "r": "card-9"
+    },
+    {
+     "s": "Q26",
+     "q": "A partnership firm had turnover of ₹260 crore last year and no borrowings. Under the ICAI scheme it is:",
+     "o": [
+      "An MSME, because it has no borrowings at all",
+      "A Large entity, because turnover exceeds ₹250 crore",
+      "An MSME, because a firm can never be a Large entity",
+      "A Large entity only if it is also listed abroad"
+     ],
+     "a": 1,
+     "x": "Turnover above ₹250 crore fails the MSME test.",
+     "r": "card-9"
+    },
+    {
+     "s": "Q27",
+     "q": "An entity that was a Large entity becomes eligible as an MSME. It can use the MSME relaxations:",
+     "o": [
+      "From the very year it first meets the MSME test",
+      "Only after the auditor certifies it for three years",
+      "After it stays an MSME for two consecutive years",
+      "Never, once it has been a Large entity"
+     ],
+     "a": 2,
+     "x": "Two consecutive years of MSME status.",
+     "r": "card-9"
+    },
+    {
+     "s": "Q28",
+     "q": "Which Accounting Standard does NOT apply to any MSME?",
+     "o": [
+      "AS 2 Valuation of Inventories",
+      "AS 10 Property, Plant and Equipment",
+      "AS 29 Provisions and Contingencies",
+      "AS 17 Segment Reporting"
+     ],
+     "a": 3,
+     "x": "AS 3, AS 17 and AS 24 do not apply to any MSME.",
+     "r": "card-10"
+    },
+    {
+     "s": "Q29",
+     "q": "AS 18 and AS 28 do not apply to an MSME whose turnover and borrowings do not exceed:",
+     "o": [
+      "₹50 crore and ₹10 crore",
+      "₹250 crore and ₹50 crore",
+      "₹10 crore and ₹2 crore",
+      "₹100 crore and ₹25 crore"
+     ],
+     "a": 0,
+     "x": "The smaller-MSME limits are ₹50 crore turnover and ₹10 crore borrowings.",
+     "r": "card-10"
+    },
+    {
+     "s": "Q30",
+     "q": "Under the Companies (Accounting Standards) Rules, 2021, an SMC has turnover and borrowings not exceeding:",
+     "o": [
+      "₹50 crore and ₹10 crore",
+      "₹250 crore and ₹50 crore",
+      "₹500 crore and ₹100 crore",
+      "₹100 crore and ₹25 crore"
+     ],
+     "a": 1,
+     "x": "Same ceilings as the MSME test.",
+     "r": "card-10"
+    }
+   ]
+  },
+  "hard": {
+   "name": "Harder questions",
+   "d": "10 questions · cases",
+   "q": [
+    {
+     "s": "H1",
+     "q": "A trust's borrowings touched ₹55 crore for one week last year; its turnover was ₹40 crore. Under the ICAI scheme it is:",
+     "o": [
+      "An MSME, as its year-end borrowings were below the limit",
+      "A Large entity, as borrowings exceeded ₹50 crore at a time",
+      "An MSME, as its turnover is far below ₹250 crore",
+      "A Large entity only if the borrowing lasted three months"
+     ],
+     "a": 1,
+     "x": "The borrowing limit applies at any time in the preceding year.",
+     "r": "card-9"
+    },
+    {
+     "s": "H2",
+     "q": "A firm is a subsidiary of a listed company. Its turnover is ₹20 crore. Under the ICAI scheme it is:",
+     "o": [
+      "An MSME, as its turnover is below ₹250 crore",
+      "An MSME, as a firm is never tested on holding status",
+      "A Large entity, as its holding entity is not an MSME",
+      "A Large entity only if it also has borrowings"
+     ],
+     "a": 2,
+     "x": "A holding or subsidiary of a non-MSME fails the test.",
+     "r": "card-9"
+    },
+    {
+     "s": "H3",
+     "q": "An MSME ceases to qualify this year. Which treatment is correct?",
+     "o": [
+      "It applies full standards from this year and restates last year's figures",
+      "It keeps the MSME relaxations for two more years before it changes",
+      "It applies full standards only from next year, with no disclosure",
+      "It applies full standards from this year without revising last year's figures"
+     ],
+     "a": 3,
+     "x": "Apply from the current period; prior figures are not revised; disclose.",
+     "r": "card-9"
+    },
+    {
+     "s": "H4",
+     "q": "An MSME with turnover ₹40 crore and borrowings ₹12 crore, not a holding or subsidiary. Which statement is correct?",
+     "o": [
+      "AS 18 and AS 28 apply to it, but AS 3 does not",
+      "AS 18 and AS 28 do not apply to it, nor does AS 3",
+      "AS 3, AS 18 and AS 28 all apply to it in full",
+      "Only AS 17 is excluded; AS 3 and AS 24 apply"
+     ],
+     "a": 0,
+     "x": "Borrowings above ₹10 crore: AS 18 and AS 28 apply; AS 3 never applies to an MSME.",
+     "r": "card-10"
+    },
+    {
+     "s": "H5",
+     "q": "An enterprise changed its inventory method; the effect is material but cannot be found. Under AS 1 it should:",
+     "o": [
+      "Not disclose the change at all, since no amount can be found",
+      "Disclose the change and state that the effect cannot be ascertained",
+      "Reverse the change and keep the earlier inventory method",
+      "Disclose only in the directors' report, not the accounts"
+     ],
+     "a": 1,
+     "x": "Disclose the change; where the amount is not ascertainable, say so.",
+     "r": "card-8"
+    },
+    {
+     "s": "H6",
+     "q": "An enterprise disclosed in its notes that it charged a capital outlay to revenue. Under AS 1 this treatment is:",
+     "o": [
+      "Acceptable, because it has been disclosed",
+      "Acceptable if the auditor agrees with the note",
+      "Still wrong, because disclosure does not remedy it",
+      "Acceptable if the amount is below 1% of profit"
+     ],
+     "a": 2,
+     "x": "Disclosure is no cure.",
+     "r": "card-8"
+    },
+    {
+     "s": "H7",
+     "q": "A company pays a dividend to its shareholders. Under the Framework this is:",
+     "o": [
+      "An expense, because it decreases economic benefits",
+      "A liability that never reduces equity",
+      "Income of the period for the shareholders' company",
+      "A distribution to owners, not an expense"
+     ],
+     "a": 3,
+     "x": "Distributions to owners are excluded from expenses.",
+     "r": "card-6"
+    },
+    {
+     "s": "H8",
+     "q": "A report is accurate but published 14 months after the year end, so users cannot use it. The Framework constraint at stake is:",
+     "o": [
+      "Timeliness",
+      "Comparability",
+      "Understandability",
+      "Neutrality"
+     ],
+     "a": 0,
+     "x": "Undue delay makes information lose relevance.",
+     "r": "card-5"
+    },
+    {
+     "s": "H9",
+     "q": "Which body does the ASB NOT meet as part of the standard-setting process as a specified body?",
+     "o": [
+      "SEBI",
+      "A stock broker's trade association",
+      "The Comptroller and Auditor General of India",
+      "The Reserve Bank of India"
+     ],
+     "a": 1,
+     "x": "Specified bodies include MCA, SEBI, C&AG, RBI, CBDT, ICSI, ICMAI.",
+     "r": "card-3"
+    },
+    {
+     "s": "H10",
+     "q": "A listed company that meets the Ind AS thresholds prepares its statements under:",
+     "o": [
+      "The Companies (Accounting Standards) Rules, 2021",
+      "The ICAI scheme for non-company entities, 2024",
+      "The Companies (Indian Accounting Standards) Rules, 2015",
+      "The Framework alone, without any standard"
+     ],
+     "a": 2,
+     "x": "Ind AS companies follow the 2015 Ind AS Rules.",
+     "r": "card-1"
+    }
+   ]
+  },
+  "curve": {
+   "name": "Curveball watch",
+   "d": "3 questions · not asked yet",
+   "q": [
+    {
+     "s": "C1",
+     "q": "An entity was a Large entity in Years 1 and 2 and met the MSME test in Years 3 and 4. It may first use the MSME relaxations in:",
+     "o": [
+      "Year 3, the first year it met the test",
+      "Year 4, after one MSME year",
+      "Year 5, after two consecutive MSME years",
+      "Never, as it was once a Large entity"
+     ],
+     "a": 2,
+     "x": "Two consecutive years as an MSME first.",
+     "r": "s8a"
+    },
+    {
+     "s": "C2",
+     "q": "The proprietor brings ₹5 lakh into the business. Under the Framework this is:",
+     "o": [
+      "Income, as it increases the business's equity",
+      "A liability of the business to its proprietor",
+      "An expense, as cash moves to the business",
+      "Not income, being a contribution from the owner"
+     ],
+     "a": 3,
+     "x": "Owner contributions are not income.",
+     "r": "s8a"
+    },
+    {
+     "s": "C3",
+     "q": "A law requires a treatment that an AS does not allow. The enterprise should:",
+     "o": [
+      "Follow the law and disclose the departure",
+      "Follow the AS and ignore the law",
+      "Follow whichever gives the lower profit",
+      "Ask NFRA for a ruling before finalising"
+     ],
+     "a": 0,
+     "x": "A standard cannot override a statute.",
+     "r": "s8a"
+    }
+   ]
+  },
+  "ret": {
+   "name": "Retention bank",
+   "d": "used only by retention papers",
+   "q": [
+    {
+     "s": "R1",
+     "q": "Under Sec. 133 of the Companies Act, 2013, the Central Government consults which body before prescribing standards?",
+     "o": [
+      "SEBI",
+      "C&AG",
+      "RBI",
+      "NFRA"
+     ],
+     "a": 3,
+     "x": "NFRA is consulted under Sec. 133.",
+     "r": "card-1"
+    },
+    {
+     "s": "R2",
+     "q": "Which body within ICAI formulates Accounting Standards?",
+     "o": [
+      "The Accounting Standards Board",
+      "The Auditing and Assurance Standards Board",
+      "The Board of Studies",
+      "The Disciplinary Directorate"
+     ],
+     "a": 0,
+     "x": "The ASB formulates AS.",
+     "r": "card-1"
+    },
+    {
+     "s": "R3",
+     "q": "A company not covered by Ind AS follows:",
+     "o": [
+      "The Companies (Indian Accounting Standards) Rules, 2015",
+      "The Companies (Accounting Standards) Rules, 2021",
+      "The ICAI MSME scheme of 2024",
+      "Only the Framework for its statements"
+     ],
+     "a": 1,
+     "x": "Non-Ind AS companies follow the 2021 AS Rules.",
+     "r": "card-1"
+    },
+    {
+     "s": "R4",
+     "q": "'The same rule applies to enterprises whose circumstances differ.' This describes which limitation?",
+     "o": [
+      "Comparability",
+      "Disclosure",
+      "Rigidity",
+      "Alternatives"
+     ],
+     "a": 2,
+     "x": "Rigidity.",
+     "r": "card-2"
+    },
+    {
+     "s": "R5",
+     "q": "Standards require disclosures that the law alone does not require. This is:",
+     "o": [
+      "A limitation of standardisation",
+      "A constraint under the Framework",
+      "A fundamental assumption",
+      "A benefit of standardisation"
+     ],
+     "a": 3,
+     "x": "More disclosure is a benefit.",
+     "r": "card-2"
+    },
+    {
+     "s": "R6",
+     "q": "Which document does the ASB issue for public comment?",
+     "o": [
+      "The Exposure Draft",
+      "The preliminary study group draft",
+      "The final Accounting Standard",
+      "The Council resolution"
+     ],
+     "a": 0,
+     "x": "The Exposure Draft.",
+     "r": "card-3"
+    },
+    {
+     "s": "R7",
+     "q": "Who prepares the preliminary draft of a standard?",
+     "o": [
+      "The ICAI Council",
+      "A study group constituted by the ASB",
+      "The Ministry of Corporate Affairs",
+      "NFRA"
+     ],
+     "a": 1,
+     "x": "The study group prepares the preliminary draft.",
+     "r": "card-3"
+    },
+    {
+     "s": "R8",
+     "q": "The Framework is best described as:",
+     "o": [
+      "An Accounting Standard with the highest priority",
+      "A law made under the Companies Act, 2013",
+      "A set of concepts that is not itself a standard",
+      "An auditing standard for statutory auditors"
+     ],
+     "a": 2,
+     "x": "It guides; it is not a standard.",
+     "r": "card-4"
+    },
+    {
+     "s": "R9",
+     "q": "Which is NOT part of the objective of financial statements under the Framework?",
+     "o": [
+      "The financial position",
+      "The performance",
+      "The cash flows",
+      "The owners' personal wealth"
+     ],
+     "a": 3,
+     "x": "Owners' personal wealth is outside the statements.",
+     "r": "card-4"
+    },
+    {
+     "s": "R10",
+     "q": "Information that is free from material error and bias is:",
+     "o": [
+      "Reliable",
+      "Relevant",
+      "Comparable",
+      "Timely"
+     ],
+     "a": 0,
+     "x": "Reliability.",
+     "r": "card-5"
+    },
+    {
+     "s": "R11",
+     "q": "Comparability requires the enterprise to:",
+     "o": [
+      "Report profit higher than last year",
+      "Use consistent policies and disclose them",
+      "Use the same auditor every year",
+      "Value all assets at market value"
+     ],
+     "a": 1,
+     "x": "Consistency and disclosure of policies.",
+     "r": "card-5"
+    },
+    {
+     "s": "R12",
+     "q": "The Framework says applying the principal characteristics and suitable standards normally results in:",
+     "o": [
+      "A higher reported profit",
+      "A lower tax liability",
+      "A true and fair view",
+      "A clean audit report always"
+     ],
+     "a": 2,
+     "x": "True and fair view.",
+     "r": "card-5"
+    },
+    {
+     "s": "R13",
+     "q": "The benefit of information should exceed its cost. This is:",
+     "o": [
+      "A principal characteristic",
+      "An element",
+      "A measurement basis",
+      "A constraint"
+     ],
+     "a": 3,
+     "x": "Benefit vs cost is a constraint.",
+     "r": "card-5"
+    },
+    {
+     "s": "R14",
+     "q": "A present obligation from past events, settled by an outflow of economic benefits, is:",
+     "o": [
+      "A liability",
+      "An expense",
+      "Equity",
+      "An asset"
+     ],
+     "a": 0,
+     "x": "Liability definition.",
+     "r": "card-6"
+    },
+    {
+     "s": "R15",
+     "q": "An increase in economic benefits that increases equity, other than owner contributions, is:",
+     "o": [
+      "Equity",
+      "Income",
+      "An asset",
+      "A liability"
+     ],
+     "a": 1,
+     "x": "Income definition.",
+     "r": "card-6"
+    },
+    {
+     "s": "R16",
+     "q": "How many elements of financial statements does the Framework name?",
+     "o": [
+      "Four",
+      "Three",
+      "Five",
+      "Six"
+     ],
+     "a": 2,
+     "x": "Asset, liability, equity, income, expense.",
+     "r": "card-6"
+    },
+    {
+     "s": "R17",
+     "q": "An item whose value cannot be measured reliably is:",
+     "o": [
+      "Recognised at an estimated market value",
+      "Recognised at nil value in the balance sheet",
+      "Recognised as income of the period",
+      "Not recognised, though it may be disclosed"
+     ],
+     "a": 3,
+     "x": "Reliable measurement is a recognition condition.",
+     "r": "card-7"
+    },
+    {
+     "s": "R18",
+     "q": "Measuring capital in constant purchasing power units is a form of:",
+     "o": [
+      "Financial capital maintenance",
+      "Physical capital maintenance",
+      "Historical cost accounting",
+      "Present value measurement"
+     ],
+     "a": 0,
+     "x": "Constant purchasing power is financial capital maintenance.",
+     "r": "card-7"
+    },
+    {
+     "s": "R19",
+     "q": "Which is a measurement basis under the Framework?",
+     "o": [
+      "Liquidation auction value",
+      "Realisable (settlement) value",
+      "Insured value",
+      "Book value of shares"
+     ],
+     "a": 1,
+     "x": "Realisable (settlement) value is one of the four.",
+     "r": "card-7"
+    },
+    {
+     "s": "R20",
+     "q": "An enterprise follows going concern, consistency and accrual. Under AS 1 it:",
+     "o": [
+      "Must disclose them every year",
+      "Must disclose only going concern",
+      "Need not disclose these assumptions",
+      "Must disclose only accrual"
+     ],
+     "a": 2,
+     "x": "Followed assumptions are presumed.",
+     "r": "card-8"
+    },
+    {
+     "s": "R21",
+     "q": "Under AS 1, significant accounting policies should be disclosed:",
+     "o": [
+      "Spread across the relevant notes",
+      "Only in the auditor's report",
+      "Only in the directors' report",
+      "In one place in the financial statements"
+     ],
+     "a": 3,
+     "x": "One place.",
+     "r": "card-8"
+    },
+    {
+     "s": "R22",
+     "q": "Recognising revenue when earned rather than when cash is received reflects:",
+     "o": [
+      "Accrual",
+      "Going concern",
+      "Consistency",
+      "Prudence"
+     ],
+     "a": 0,
+     "x": "Accrual.",
+     "r": "card-8"
+    },
+    {
+     "s": "R23",
+     "q": "Which condition is NOT part of the MSME test under the ICAI scheme?",
+     "o": [
+      "Turnover of ₹250 crore or less",
+      "Net worth of less than ₹100 crore",
+      "Borrowings of ₹50 crore or less",
+      "Not listed or in the process of listing"
+     ],
+     "a": 1,
+     "x": "Net worth is not a condition.",
+     "r": "card-9"
+    },
+    {
+     "s": "R24",
+     "q": "A Large entity under the ICAI scheme must:",
+     "o": [
+      "Comply only with AS 1 and AS 2",
+      "Comply with Ind AS instead of AS",
+      "Comply with all Accounting Standards in full",
+      "Comply with none until it is listed"
+     ],
+     "a": 2,
+     "x": "Full compliance.",
+     "r": "card-9"
+    },
+    {
+     "s": "R25",
+     "q": "An MSME that uses the relaxations must disclose:",
+     "o": [
+      "Its turnover and borrowings for each of the last five accounting years",
+      "The name of its holding entity and the share of capital that entity holds",
+      "Each relaxation it did not use in the year, with the reason for not using it",
+      "That it is an MSME and has complied with the standards applicable to MSMEs"
+     ],
+     "a": 3,
+     "x": "Disclosure of MSME status.",
+     "r": "card-9"
+    },
+    {
+     "s": "R26",
+     "q": "Which three standards do not apply to any MSME?",
+     "o": [
+      "AS 3, AS 17 and AS 24",
+      "AS 1, AS 2 and AS 9",
+      "AS 18, AS 28 and AS 29",
+      "AS 10, AS 15 and AS 22"
+     ],
+     "a": 0,
+     "x": "AS 3, AS 17, AS 24.",
+     "r": "card-10"
+    },
+    {
+     "s": "R27",
+     "q": "AS 28 relief for an MSME that must apply it allows:",
+     "o": [
+      "No impairment test for any asset in any year of the MSME period",
+      "A reasonable estimate in place of present value for value in use",
+      "Net selling price only, with value in use never computed at all",
+      "Deferral of every impairment loss for two years after it arises"
+     ],
+     "a": 1,
+     "x": "Value in use may be a reasonable estimate.",
+     "r": "card-10"
+    },
+    {
+     "s": "R28",
+     "q": "An SMC cannot be:",
+     "o": [
+      "A private company with turnover of ₹100 crore last year",
+      "A company with borrowings of ₹40 crore throughout the year",
+      "A bank, financial institution or insurance company",
+      "An unlisted public company with no holding company at all"
+     ],
+     "a": 2,
+     "x": "Banks, FIs and insurers are excluded.",
+     "r": "card-10"
+    },
+    {
+     "s": "R29",
+     "q": "An entity meets the MSME test this year for the first time after being Large. In this year it:",
+     "o": [
+      "Uses all the MSME relaxations",
+      "Uses only the AS 3 exemption",
+      "Chooses Ind AS instead",
+      "Still applies the full standards"
+     ],
+     "a": 3,
+     "x": "It must first stay an MSME for two consecutive years.",
+     "r": "s8a"
+    },
+    {
+     "s": "R30",
+     "q": "Drawings by the proprietor are, under the Framework:",
+     "o": [
+      "Not an expense, being a distribution to the owner",
+      "An expense, as they reduce the business's equity",
+      "A liability of the proprietor to the business",
+      "Income of the proprietor in the business's books"
+     ],
+     "a": 0,
+     "x": "Distributions to owners are not expenses.",
+     "r": "s8a"
+    }
+   ]
+  },
+  "card": {
+   "name": "Card check questions",
+   "d": "6 questions · for cards the other sets test less",
+   "q": [
+    {
+     "s": "K1",
+     "q": "Which of the following is NOT a fundamental accounting assumption under AS 1?",
+     "o": [
+      "Going concern",
+      "Prudence",
+      "Accrual",
+      "Consistency"
+     ],
+     "a": 1,
+     "x": "Prudence is a consideration for selecting policies.",
+     "r": "s8"
+    },
+    {
+     "s": "K2",
+     "q": "For accounting periods from 1 April 2024, Levels I to IV for non-company entities:",
+     "o": [
+      "Continue unchanged for all non-company entities",
+      "Apply only to trusts and societies",
+      "Have been replaced by MSME and Large entity",
+      "Apply only to entities with borrowings"
+     ],
+     "a": 2,
+     "x": "The August 2024 scheme superseded the Levels.",
+     "r": "s8"
+    },
+    {
+     "s": "K3",
+     "q": "Accounting Standards cannot override:",
+     "o": [
+      "The enterprise's own accounting manual",
+      "The Framework issued by ICAI",
+      "Industry practice of other enterprises",
+      "A statute such as the Companies Act, 2013"
+     ],
+     "a": 3,
+     "x": "The law prevails over a standard.",
+     "r": "card-2"
+    },
+    {
+     "s": "K4",
+     "q": "Which of the following is a user of financial statements named in the Framework?",
+     "o": [
+      "Suppliers and other trade creditors",
+      "The enterprise's own statutory auditor",
+      "The accounting software vendor",
+      "The standard-setting study group"
+     ],
+     "a": 0,
+     "x": "The Framework lists investors, employees, lenders, suppliers, customers, government and the public.",
+     "r": "card-4"
+    },
+    {
+     "s": "K5",
+     "q": "Which measurement basis is most commonly used, according to the Framework?",
+     "o": [
+      "Present value",
+      "Historical cost",
+      "Current cost",
+      "Realisable value"
+     ],
+     "a": 1,
+     "x": "Historical cost is the most common basis.",
+     "r": "card-7"
+    },
+    {
+     "s": "K6",
+     "q": "Which entity can never be an MSME under the ICAI scheme?",
+     "o": [
+      "A partnership firm with ₹5 crore turnover",
+      "A society with no borrowings at all",
+      "A bank, financial institution or insurance company",
+      "A sole proprietor with ₹1 crore turnover"
+     ],
+     "a": 2,
+     "x": "Banks, FIs and insurers are excluded.",
+     "r": "card-9"
+    }
+   ]
+  }
+ }
+}
