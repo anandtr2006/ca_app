@@ -8,5 +8,5 @@ bash publish_live.sh || echo "PUBLISH FAILED - the phone's update button will no
 read -r VC VN < VERSION
 git add -A; git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
 git -c user.name="CA build" -c user.email="ca@build" commit -qm "${1:-Build $VN (versionCode $VC)}"
-if ! git push -q origin HEAD:main; then git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:main; fi
+if ! git push -q origin HEAD:main; then git fetch -q origin main && git rebase -q FETCH_HEAD && git push -q origin HEAD:main; fi
 git log --oneline -1

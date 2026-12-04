@@ -11,7 +11,7 @@ APK=${1:-CA-Inter-Daily.apk}
 test -f assets/index.html || { echo "PUBLISH: no assets/index.html - run make_app.sh first"; exit 1; }
 test -f "$APK" || { echo "PUBLISH: no $APK - run build.sh first"; exit 1; }
 grep -q "v$VN" assets/index.html || { echo "PUBLISH: assets/index.html does not carry v$VN - run make_app.sh"; exit 1; }
-unzip -p "$APK" assets/index.html | grep -q "v$VN" || { echo "PUBLISH: $APK is not the v$VN build - run build.sh"; exit 1; }
+unzip -p "$APK" assets/index.html | grep -c "v$VN" >/dev/null || { echo "PUBLISH: $APK is not the v$VN build - run build.sh"; exit 1; }
 URL=$(git remote get-url origin)
 W=$(mktemp -d); trap 'rm -rf "$W"' EXIT
 cp "$APK" "$W/CA-Inter-Daily.apk"; cp assets/index.html "$W/"

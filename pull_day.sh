@@ -3,7 +3,7 @@
 # usage: bash pull_day.sh NN      exit 0 = day NN present; exit 2 = day NN not in the repo yet
 set -euo pipefail
 cd "$(dirname "$0")"; NN=$(printf %02d "$((10#$1))")
-git fetch -q origin main && git reset -q --hard origin/main
+git fetch -q origin main && git reset -q --hard FETCH_HEAD
 echo "repo at $(git log --oneline -1)"
 if [ ! -f content/day$NN.md ] || [ ! -f content/day${NN}_q.json ]; then echo "PULL_DAY: day $NN not in the repo yet"; exit 2; fi
 python3 lint_day.py content/day$NN.md content/day${NN}_q.json | tail -3 || true
