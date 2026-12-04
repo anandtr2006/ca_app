@@ -33,7 +33,10 @@ function migrate(o){if(!o||typeof o!=="object")return {};
   delete o.gf;delete o.gfv;delete o._noNew;return o}
 let S={flash:{},map:[],hist:[],day:KEYS[KEYS.length-1],fs:18,srs:{},st:{},read:{},last:null,act:[],hide:false};
 let LOADERR="";
-try{const raw=localStorage.getItem(KEY);if(raw)S=Object.assign(S,migrate(fromDisk(JSON.parse(raw))))}catch(e){LOADERR=String(e)}
+/* SAFE MIGRATION: the v2 progress is kept untouched in "ca-app-v2-raw" before the first v3 save, and progress that
+   cannot be read is kept in "ca-app-unread" instead of being overwritten (Settings > Restore from text can bring either back) */
+try{const raw=localStorage.getItem(KEY);if(raw){try{if(!/"v":3\b/.test(raw)&&!localStorage.getItem("ca-app-v2-raw"))localStorage.setItem("ca-app-v2-raw",raw)}catch(x){}
+  try{S=Object.assign(S,migrate(fromDisk(JSON.parse(raw))))}catch(e){LOADERR=String(e);try{localStorage.setItem("ca-app-unread",raw)}catch(x){}}}}catch(e){LOADERR=String(e)}
 ["srs","st","read","qr","qa","cfg"].forEach(k=>{if(!S[k]||typeof S[k]!=="object"||Array.isArray(S[k]))S[k]={}});
 ["act","map","hist","ct"].forEach(k=>{if(!Array.isArray(S[k]))S[k]=[]});
 S.cfg=Object.assign({},CFG0,S.cfg);
